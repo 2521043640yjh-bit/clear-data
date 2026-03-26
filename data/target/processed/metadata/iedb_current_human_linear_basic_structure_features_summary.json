@@ -1,0 +1,24 @@
+{
+  "input_file": "iedb_current_human_linear_structure_ready_metadata.csv",
+  "input_row_count": 2479,
+  "rows_with_local_structure": 1539,
+  "unique_structure_file_count": 229,
+  "source_counts": {
+    "AlphaFold": 68,
+    "PDB": 161
+  },
+  "sample_source_counts": {
+    "AlphaFold": 124,
+    "PDB": 1415
+  },
+  "feature_non_null_counts": {
+    "declared_sequence_length": 229,
+    "pdb_resolution_high": 96,
+    "alphafold_global_confidence": 68,
+    "radius_of_gyration": 229
+  },
+  "sample_receptor_type_counts": {
+    "Antibody": 1027,
+    "TCR": 512
+  }
+}

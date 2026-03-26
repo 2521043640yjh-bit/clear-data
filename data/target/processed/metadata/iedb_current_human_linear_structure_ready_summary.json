@@ -1,0 +1,25 @@
+{
+  "metadata_file": "iedb_current_human_linear_strict_core_metadata.csv",
+  "mapping_file": "iedb_current_human_linear_structure_mapping_enriched.csv",
+  "manifest_file": "iedb_current_human_linear_structure_download_manifest_enriched.csv",
+  "row_count": 2479,
+  "unique_antigen_count": 373,
+  "rows_with_resolved_mapping": 1539,
+  "rows_with_local_structure": 1539,
+  "rows_without_local_structure": 940,
+  "unique_antigens_with_local_structure": 241,
+  "unique_antigens_without_local_structure": 132,
+  "structure_selected_source_counts": {
+    "AlphaFold": 124,
+    "PDB": 1415,
+    "unresolved": 940
+  },
+  "structure_mapping_status_counts": {
+    "resolved_downloaded": 1539,
+    "unresolved": 940
+  },
+  "receptor_type_counts": {
+    "Antibody": 1215,
+    "TCR": 1264
+  }
+}

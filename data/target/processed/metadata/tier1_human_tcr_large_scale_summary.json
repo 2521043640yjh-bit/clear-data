@@ -1,0 +1,42 @@
+{
+  "dataset_name": "tier1_human_tcr_large_scale",
+  "dataset_variant": "balanced_binary",
+  "comparison_group": "current",
+  "raw_source_stats": {
+    "VDJdb": {
+      "raw_record_count": 139744,
+      "human_valid_record_count": 113478
+    },
+    "McPAS-TCR": {
+      "raw_record_count": 40731,
+      "human_valid_record_count": 12123
+    }
+  },
+  "vdjdb_release": {
+    "tag_name": "2025-12-29",
+    "release_name": "Happy New Year! release",
+    "published_at": "2025-12-30T14:55:37Z",
+    "html_url": "https://github.com/antigenomics/vdjdb-db/releases/tag/2025-12-29",
+    "asset_name": "vdjdb-2025-12-29.zip",
+    "asset_url": "https://github.com/antigenomics/vdjdb-db/releases/download/2025-12-29/vdjdb-2025-12-29.zip",
+    "asset_size": 72822249
+  },
+  "positive_pair_count": 94601,
+  "positive_source_counts": {
+    "McPAS-TCR": 6893,
+    "VDJdb": 87708
+  },
+  "balanced_record_count": 189202,
+  "balanced_label_counts": {
+    "0": 94601,
+    "1": 94601
+  },
+  "receptor_seq_type_counts": {
+    "TCR_beta_CDR3": 189202
+  },
+  "set_counts": {
+    "test": 10294,
+    "train": 165260,
+    "val": 13648
+  }
+}

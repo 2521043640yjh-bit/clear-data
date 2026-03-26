@@ -1,0 +1,12 @@
+{
+  "mapping_file": "iedb_current_human_linear_structure_mapping.csv",
+  "resolved_count": 187,
+  "download_status_counts": {
+    "already_exists": 1,
+    "downloaded": 186
+  },
+  "source_counts": {
+    "AlphaFold": 52,
+    "PDB": 135
+  }
+}

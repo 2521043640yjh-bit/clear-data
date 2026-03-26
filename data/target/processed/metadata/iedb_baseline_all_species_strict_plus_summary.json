@@ -1,0 +1,36 @@
+{
+  "dataset_name": "iedb_baseline_all_species",
+  "dataset_variant": "strict_plus",
+  "comparison_group": "baseline",
+  "input_file_count": 3,
+  "input_files": [
+    "b_cell_ic50_like.csv",
+    "b_cell_kd.csv",
+    "t_cell_kd.csv"
+  ],
+  "record_count": 4729,
+  "binary_eligible_count": 3654,
+  "label_counts": {
+    "0.0": 1586,
+    "1.0": 2068,
+    "NaN": 1075
+  },
+  "affinity_bucket_counts": {
+    "high": 2068,
+    "low": 1586,
+    "medium": 1075
+  },
+  "receptor_type_counts": {
+    "Antibody": 3252,
+    "TCR": 1477
+  },
+  "affinity_measure_type_counts": {
+    "IC50": 321,
+    "KD": 4408
+  },
+  "set_counts": {
+    "test": 976,
+    "train": 3477,
+    "val": 276
+  }
+}

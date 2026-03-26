@@ -1,0 +1,25 @@
+{
+  "input_file": "iedb_current_human_linear_strict_core_metadata.csv",
+  "unique_antigen_count": 373,
+  "accession_kind_counts": {
+    "missing": 3,
+    "non_uniprot_accession": 161,
+    "uniprot_like": 209
+  },
+  "pdb_query_status_counts": {
+    "matched": 135,
+    "query_failed": 74,
+    "skipped_non_uniprot": 164
+  },
+  "alphafold_query_status_counts": {
+    "matched": 145,
+    "no_match": 5,
+    "query_failed": 59,
+    "skipped_non_uniprot": 164
+  },
+  "selected_structure_source_counts": {
+    "AlphaFold": 52,
+    "PDB": 135,
+    "unresolved": 186
+  }
+}

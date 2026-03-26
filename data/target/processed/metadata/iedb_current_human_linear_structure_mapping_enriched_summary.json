@@ -1,0 +1,22 @@
+{
+  "input_file": "iedb_current_human_linear_structure_mapping.csv",
+  "row_count": 373,
+  "updated_rows": 113,
+  "accession_kind_counts": {
+    "missing": 3,
+    "non_uniprot_accession": 48,
+    "resolved_to_uniprot": 113,
+    "uniprot_like": 209
+  },
+  "uniprot_resolution_status_counts": {
+    "no_match": 41,
+    "no_unique_match": 7,
+    "resolved": 113,
+    "NaN": 212
+  },
+  "selected_structure_source_counts": {
+    "AlphaFold": 69,
+    "PDB": 172,
+    "unresolved": 132
+  }
+}

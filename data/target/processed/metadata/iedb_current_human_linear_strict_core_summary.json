@@ -1,0 +1,34 @@
+{
+  "dataset_name": "iedb_current_human_linear",
+  "dataset_variant": "strict_core",
+  "comparison_group": "current",
+  "input_file_count": 2,
+  "input_files": [
+    "b_cell_kd_human_linear.csv",
+    "t_cell_kd_human_linear.csv"
+  ],
+  "record_count": 2479,
+  "binary_eligible_count": 2001,
+  "label_counts": {
+    "0.0": 1167,
+    "1.0": 834,
+    "NaN": 478
+  },
+  "affinity_bucket_counts": {
+    "high": 834,
+    "low": 1167,
+    "medium": 478
+  },
+  "receptor_type_counts": {
+    "Antibody": 1215,
+    "TCR": 1264
+  },
+  "affinity_measure_type_counts": {
+    "KD": 2479
+  },
+  "set_counts": {
+    "test": 413,
+    "train": 1908,
+    "val": 158
+  }
+}
