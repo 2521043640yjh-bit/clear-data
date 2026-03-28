@@ -280,12 +280,36 @@ def query_alphafold_match(session: requests.Session, accession: str) -> dict[str
     }
 
 
-def map_antigens(metadata_csv: Path) -> pd.DataFrame:
+def _record_key(antigen_name: object, antigen_id: object) -> tuple[str, str]:
+    def normalize(value: object) -> str:
+        if pd.isna(value):
+            return ""
+        return str(value)
+
+    return normalize(antigen_name), normalize(antigen_id)
+
+
+def load_seed_mapping(seed_mapping_csv: Path | None) -> dict[tuple[str, str], dict[str, object]]:
+    if seed_mapping_csv is None or not seed_mapping_csv.exists():
+        return {}
+
+    seed_frame = pd.read_csv(seed_mapping_csv, low_memory=False).drop_duplicates(
+        subset=["antigen_name", "antigen_id"],
+        keep="first",
+    )
+    seed_lookup: dict[tuple[str, str], dict[str, object]] = {}
+    for row in seed_frame.to_dict(orient="records"):
+        seed_lookup[_record_key(row.get("antigen_name"), row.get("antigen_id"))] = row
+    return seed_lookup
+
+
+def map_antigens(metadata_csv: Path, seed_mapping_csv: Path | None = None) -> pd.DataFrame:
     source = pd.read_csv(metadata_csv, low_memory=False)
     unique_antigens = source[["antigen_name", "antigen_id"]].drop_duplicates().reset_index(drop=True)
     unique_antigens["normalized_accession"], unique_antigens["accession_kind"] = zip(
         *unique_antigens["antigen_id"].map(normalize_antigen_accession)
     )
+    seed_lookup = load_seed_mapping(seed_mapping_csv)
 
     session = requests.Session()
     session.headers.update(DEFAULT_HEADERS)
@@ -295,7 +319,17 @@ def map_antigens(metadata_csv: Path) -> pd.DataFrame:
 
     rows: list[dict[str, object]] = []
     for record in unique_antigens.to_dict(orient="records"):
+        seed_row = seed_lookup.get(_record_key(record["antigen_name"], record["antigen_id"]))
+        if seed_row is not None:
+            row = dict(seed_row)
+            row["antigen_name"] = record["antigen_name"]
+            row["antigen_id"] = record["antigen_id"]
+            row["mapping_seed_source"] = str(seed_mapping_csv)
+            rows.append(row)
+            continue
+
         row = dict(record)
+        row["mapping_seed_source"] = None
         accession = record["normalized_accession"]
 
         row.update(
@@ -366,10 +400,12 @@ def map_antigens(metadata_csv: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def build_summary(mapping_frame: pd.DataFrame, metadata_csv: Path) -> dict[str, object]:
+def build_summary(mapping_frame: pd.DataFrame, metadata_csv: Path, seed_mapping_csv: Path | None = None) -> dict[str, object]:
     return {
         "input_file": metadata_csv.name,
         "unique_antigen_count": int(len(mapping_frame)),
+        "seed_mapping_file": seed_mapping_csv.name if seed_mapping_csv else None,
+        "seed_reused_count": int(mapping_frame["mapping_seed_source"].notna().sum()) if "mapping_seed_source" in mapping_frame else 0,
         "accession_kind_counts": mapping_frame["accession_kind"].value_counts(dropna=False).sort_index().to_dict(),
         "pdb_query_status_counts": mapping_frame["pdb_query_status"].value_counts(dropna=False).sort_index().to_dict(),
         "alphafold_query_status_counts": mapping_frame["alphafold_query_status"].value_counts(dropna=False).sort_index().to_dict(),
@@ -377,9 +413,14 @@ def build_summary(mapping_frame: pd.DataFrame, metadata_csv: Path) -> dict[str, 
     }
 
 
-def run_mapping(metadata_csv: Path, output_csv: Path, summary_json: Path) -> dict[str, object]:
-    mapping_frame = map_antigens(metadata_csv)
-    summary = build_summary(mapping_frame, metadata_csv)
+def run_mapping(
+    metadata_csv: Path,
+    output_csv: Path,
+    summary_json: Path,
+    seed_mapping_csv: Path | None = None,
+) -> dict[str, object]:
+    mapping_frame = map_antigens(metadata_csv, seed_mapping_csv=seed_mapping_csv)
+    summary = build_summary(mapping_frame, metadata_csv, seed_mapping_csv=seed_mapping_csv)
 
     output_csv.parent.mkdir(parents=True, exist_ok=True)
     summary_json.parent.mkdir(parents=True, exist_ok=True)
@@ -405,6 +446,11 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         default=Path("data/target/processed/metadata/iedb_current_human_linear_structure_mapping_summary.json"),
     )
+    parser.add_argument(
+        "--seed-mapping-csv",
+        type=Path,
+        default=None,
+    )
     return parser.parse_args()
 
 
@@ -414,6 +460,7 @@ def main() -> None:
         metadata_csv=args.metadata_csv,
         output_csv=args.output_csv,
         summary_json=args.summary_json,
+        seed_mapping_csv=args.seed_mapping_csv,
     )
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 

@@ -1,0 +1,15 @@
+{
+  "mapping_file": "iedb_baseline_all_species_structure_mapping_enriched.csv",
+  "resolved_count": 439,
+  "download_status_counts": {
+    "already_exists": 257,
+    "downloaded": 179,
+    "failed: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P01326-F1-model_v6.cif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))": 1,
+    "failed: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P08677-F1-model_v6.cif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))": 1,
+    "failed: HTTPSConnectionPool(host='files.rcsb.org', port=443): Max retries exceeded with url: /download/4Z54.cif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))": 1
+  },
+  "source_counts": {
+    "AlphaFold": 138,
+    "PDB": 301
+  }
+}

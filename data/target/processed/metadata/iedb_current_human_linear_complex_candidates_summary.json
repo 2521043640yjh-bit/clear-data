@@ -1,0 +1,17 @@
+{
+  "input_file": "iedb_current_human_linear_structure_ready_metadata.csv",
+  "pdb_row_count": 1415,
+  "pdb_unique_structure_count": 160,
+  "entity_inventory_count": 657,
+  "complex_candidate_rows": 506,
+  "complex_candidate_unique_pdb": 31,
+  "candidate_reason_counts": {
+    "counterpart_entity_with_direct_contact": 506,
+    "counterpart_entity_without_direct_contact": 2,
+    "no_counterpart_entity": 907
+  },
+  "receptor_type_counts": {
+    "Antibody": 421,
+    "TCR": 85
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "local_pdb_asset_count": 160,
+  "mapping_unique_selected_pdb_count": 160,
+  "structure_ready_pdb_row_count": 1415,
+  "title_heuristic": {
+    "unique_pdb_count": 58,
+    "row_count": 659
+  },
+  "entity_heuristic": {
+    "unique_pdb_count": 55,
+    "row_count": 621
+  },
+  "title_or_entity_union": {
+    "unique_pdb_count": 58,
+    "row_count": 659,
+    "receptor_type_counts": {
+      "Antibody": 428,
+      "TCR": 231
+    }
+  },
+  "category_counts": {
+    "antibody_complex_like": {
+      "unique_pdb_count": 35,
+      "row_count": 468
+    },
+    "tcr_complex_like": {
+      "unique_pdb_count": 9,
+      "row_count": 86
+    },
+    "mhc_complex_like": {
+      "unique_pdb_count": 16,
+      "row_count": 110
+    }
+  }
+}

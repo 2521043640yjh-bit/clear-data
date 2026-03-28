@@ -1,0 +1,440 @@
+﻿antigen_name,antigen_id,normalized_accession,resolved_uniprot_accession,selected_structure_source,selected_structure_id,selected_structure_url,download_status,local_path
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/P05877.1,P05877,,PDB,1K5M,https://files.rcsb.org/download/1K5M.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1K5M.cif
+Circumsporozoite protein,http://www.ncbi.nlm.nih.gov/protein/CAB38998.2,CAB38998,Q7K740,PDB,7RXP,https://files.rcsb.org/download/7RXP.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7RXP.cif
+Envelope glycoprotein B,P06473,P06473,,PDB,5CXF,https://files.rcsb.org/download/5CXF.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5CXF.cif
+Spike glycoprotein,P0DTC2,P0DTC2,,PDB,7EAM,https://files.rcsb.org/download/7EAM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7EAM.cif
+Spike glycoprotein,K9N5Q8,K9N5Q8,K9N5Q8,PDB,7X25,https://files.rcsb.org/download/7X25.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7X25.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/ADN03339.1,ADN03339,E0YJ44,PDB,8OPO,https://files.rcsb.org/download/8OPO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8OPO.cif
+Circumsporozoite protein,http://www.ncbi.nlm.nih.gov/protein/P02893.1,P02893,,PDB,6WG1,https://files.rcsb.org/download/6WG1.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6WG1.cif
+Spike glycoprotein,P59594,P59594,,PDB,8H0X,https://files.rcsb.org/download/8H0X.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8H0X.cif
+,http://www.ncbi.nlm.nih.gov/protein/BAC23086.1,BAC23086,Q8BES5,PDB,6GV4,https://files.rcsb.org/download/6GV4.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6GV4.cif
+Apolipoprotein E,P02649,P02649,P02649,PDB,8AX9,https://files.rcsb.org/download/8AX9.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8AX9.cif
+Major surface glycoprotein G,http://www.ncbi.nlm.nih.gov/protein/P03423.1,P03423,,PDB,9CQA,https://files.rcsb.org/download/9CQA.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9CQA.cif
+Major prion protein,P10279,P10279,P10279,AlphaFold,AF-P10279-F1,https://alphafold.ebi.ac.uk/files/AF-P10279-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P10279-F1.cif
+Ribosome-inactivating protein,http://www.ncbi.nlm.nih.gov/protein/P02879.1,P02879,P02879,PDB,7TGF,https://files.rcsb.org/download/7TGF.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7TGF.cif
+Hepcidin,P81172,P81172,P81172,PDB,3H0T,https://files.rcsb.org/download/3H0T.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3H0T.cif
+"Folylpolyglutamate synthase, mitochondrial",Q05932,Q05932,Q05932,AlphaFold,AF-Q05932-F1,https://alphafold.ebi.ac.uk/files/AF-Q05932-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q05932-F1.cif
+Lymphocyte activation gene 3 protein,http://www.ncbi.nlm.nih.gov/protein/CAA36243.3,CAA36243,P18627,PDB,8SR0,https://files.rcsb.org/download/8SR0.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8SR0.cif
+Lipoprotein lipase,P06858,P06858,P06858,PDB,6OAU,https://files.rcsb.org/download/6OAU.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6OAU.cif
+Circumsporozoite protein,http://www.ncbi.nlm.nih.gov/protein/AAA29527.1,AAA29527,P19597,PDB,9HZJ,https://files.rcsb.org/download/9HZJ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9HZJ.cif
+General control transcription factor GCN4,http://www.ncbi.nlm.nih.gov/protein/P03069.1,P03069,P03069,PDB,5APZ,https://files.rcsb.org/download/5APZ.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\5APZ.cif
+Pituitary adenylate cyclase-activating polypeptide,http://www.ncbi.nlm.nih.gov/protein/AAB21470.1,AAB21470,P18509,PDB,6M1I,https://files.rcsb.org/download/6M1I.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6M1I.cif
+Botulinum neurotoxin type A,http://www.ncbi.nlm.nih.gov/protein/ABS38337.1,ABS38337,P0DPI1,PDB,3FUO,https://files.rcsb.org/download/3FUO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3FUO.cif
+Conglutin-7,http://www.ncbi.nlm.nih.gov/protein/AAN77576.1,AAN77576,Q6PSU2,PDB,9CMC,https://files.rcsb.org/download/9CMC.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9CMC.cif
+Amyloid-beta precursor protein,P05067,P05067,,PDB,4PWQ,https://files.rcsb.org/download/4PWQ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4PWQ.cif
+Programmed cell death 1 ligand 1,Q9NZQ7,Q9NZQ7,Q9NZQ7,PDB,4Z18,https://files.rcsb.org/download/4Z18.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4Z18.cif
+Botulinum neurotoxin type A,http://www.ncbi.nlm.nih.gov/protein/Q00496.2,Q00496,,PDB,3FFZ,https://files.rcsb.org/download/3FFZ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3FFZ.cif
+Transcobalamin-2,P20062,P20062,P20062,PDB,7QBF,https://files.rcsb.org/download/7QBF.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7QBF.cif
+Fusion glycoprotein F0,http://www.ncbi.nlm.nih.gov/protein/P03420.1,P03420,P03420,PDB,4CCF,https://files.rcsb.org/download/4CCF.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4CCF.cif
+Reticulocyte-binding protein homolog 5,http://www.ncbi.nlm.nih.gov/protein/ACB87908.1,ACB87908,B2L3N7,PDB,4U0R,https://files.rcsb.org/download/4U0R.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4U0R.cif
+Fusion protein,http://www.ncbi.nlm.nih.gov/protein/AAK85078.1,AAK85078,Q77GB4,AlphaFold,AF-0000000365767794,https://alphafold.ebi.ac.uk/files/AF-0000000365767794-model_v1.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365767794.cif
+Protective antigen,http://www.ncbi.nlm.nih.gov/protein/P13423.2,P13423,P13423,PDB,4H2A,https://files.rcsb.org/download/4H2A.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4H2A.cif
+Carbonic anhydrase 9,Q16790,Q16790,Q16790,AlphaFold,AF-Q16790-F1,https://alphafold.ebi.ac.uk/files/AF-Q16790-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q16790-F1.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/QHD43416.1,QHD43416,P0DTC2,PDB,7EAM,https://files.rcsb.org/download/7EAM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7EAM.cif
+Envelope glycoprotein gp160,Q2N0S6,Q2N0S6,,PDB,8EUV,https://files.rcsb.org/download/8EUV.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8EUV.cif
+Glucose-6-phosphate isomerase,P06744,P06744,P06744,AlphaFold,AF-P06744-F1,https://alphafold.ebi.ac.uk/files/AF-P06744-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P06744-F1.cif
+Conglutin,http://www.ncbi.nlm.nih.gov/protein/AAD56337.1,AAD56337,Q647G9,PDB,1W2Q,https://files.rcsb.org/download/1W2Q.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1W2Q.cif
+Ara h 2,http://www.ncbi.nlm.nih.gov/protein/ACN62248.1,ACN62248,Q6PSU2,PDB,9CMC,https://files.rcsb.org/download/9CMC.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9CMC.cif
+Bet v 1,http://www.ncbi.nlm.nih.gov/protein/CAA96545.1,CAA96545,O23754,AlphaFold,AF-O23754-F1,https://alphafold.ebi.ac.uk/files/AF-O23754-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-O23754-F1.cif
+Envelope glycoprotein E,http://www.ncbi.nlm.nih.gov/protein/Q9J3M8.1,Q9J3M8,,PDB,9JZQ,https://files.rcsb.org/download/9JZQ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9JZQ.cif
+Secretory phospholipase A2 receptor,Q13018,Q13018,Q13018,PDB,7QSR,https://files.rcsb.org/download/7QSR.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7QSR.cif
+Ribosome-inactivating protein,http://www.ncbi.nlm.nih.gov/protein/ACZ56253.1,ACZ56253,D2JYS6,AlphaFold,AF-D2JYS6-F1,https://alphafold.ebi.ac.uk/files/AF-D2JYS6-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-D2JYS6-F1.cif
+Neisseria adhesin A,http://www.ncbi.nlm.nih.gov/protein/CAX50956.1,CAX50956,A0A9K2KQ33,AlphaFold,AF-A0A9K2KQ33-F1,https://alphafold.ebi.ac.uk/files/AF-A0A9K2KQ33-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-A0A9K2KQ33-F1.cif
+Circumsporozoite protein,P19597,P19597,,PDB,9HZJ,https://files.rcsb.org/download/9HZJ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9HZJ.cif
+Thrombospondin type-1 domain-containing protein 7A,Q9UPZ6,Q9UPZ6,Q9UPZ6,PDB,8OXR,https://files.rcsb.org/download/8OXR.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8OXR.cif
+Thyroid peroxidase,P07202,P07202,P07202,AlphaFold,AF-P07202-F1,https://alphafold.ebi.ac.uk/files/AF-P07202-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P07202-F1.cif
+Creatine kinase M-type,P06732,P06732,P06732,PDB,1I0E,https://files.rcsb.org/download/1I0E.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1I0E.cif
+Serine protease HTRA1,Q92743,Q92743,Q92743,PDB,3NUM,https://files.rcsb.org/download/3NUM.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3NUM.cif
+Lymphocyte activation gene 3 protein,http://www.ncbi.nlm.nih.gov/protein/NP_002277.4,NP_002277,P18627,PDB,8SR0,https://files.rcsb.org/download/8SR0.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8SR0.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/P15423.1,P15423,,PDB,7CYC,https://files.rcsb.org/download/7CYC.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7CYC.cif
+Circumsporozoite protein,Q27325,Q27325,,AlphaFold,AF-Q27325-F1,https://alphafold.ebi.ac.uk/files/AF-Q27325-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q27325-F1.cif
+Ubiquitin-conjugating enzyme E2 J1,Q9Y385,Q9Y385,Q9Y385,AlphaFold,AF-Q9Y385-F1,https://alphafold.ebi.ac.uk/files/AF-Q9Y385-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9Y385-F1.cif
+Collagen alpha-1(IV) chain,http://www.ncbi.nlm.nih.gov/protein/AAI51221.1,AAI51221,P02462,AlphaFold,AF-P02462-F1,https://alphafold.ebi.ac.uk/files/AF-P02462-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P02462-F1.cif
+Microtubule-associated protein tau,P10636,P10636,,PDB,5E2W,https://files.rcsb.org/download/5E2W.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5E2W.cif
+Hepatic and glial cell adhesion molecule,Q14CZ8,Q14CZ8,,PDB,7UQC,https://files.rcsb.org/download/7UQC.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7UQC.cif
+Spike protein,http://www.ncbi.nlm.nih.gov/protein/YP_009755897.1,YP_009755897,A0A4D6FWE9,AlphaFold,AF-0000000365838460,https://alphafold.ebi.ac.uk/files/AF-0000000365838460-model_v1.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365838460.cif
+Genome polyprotein,http://www.ncbi.nlm.nih.gov/protein/AAB66324.1,AAB66324,P27958,PDB,2XI3,https://files.rcsb.org/download/2XI3.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2XI3.cif
+Jug r 2,Q9SEW4,Q9SEW4,,PDB,7LVF,https://files.rcsb.org/download/7LVF.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7LVF.cif
+Atypical chemokine receptor 1,http://www.ncbi.nlm.nih.gov/protein/AHN10455.1,AHN10455,A0A059TA82,AlphaFold,AF-A0A059TA82-F1,https://alphafold.ebi.ac.uk/files/AF-A0A059TA82-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-A0A059TA82-F1.cif
+Macrophage migration inhibitory factor,P14174,P14174,,PDB,9JIT,https://files.rcsb.org/download/9JIT.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9JIT.cif
+Bet v 1,http://www.ncbi.nlm.nih.gov/protein/P43177.2,P43177,P43177,AlphaFold,AF-P43177-F1,https://alphafold.ebi.ac.uk/files/AF-P43177-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P43177-F1.cif
+Bet v 1,http://www.ncbi.nlm.nih.gov/protein/CAB02160.1,CAB02160,Q96370,AlphaFold,AF-Q96370-F1,https://alphafold.ebi.ac.uk/files/AF-Q96370-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q96370-F1.cif
+Bet v 1,http://www.ncbi.nlm.nih.gov/protein/P43178.2,P43178,P43178,AlphaFold,AF-P43178-F1,https://alphafold.ebi.ac.uk/files/AF-P43178-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P43178-F1.cif
+Bet v 1,http://www.ncbi.nlm.nih.gov/protein/P45431.2,P45431,P45431,AlphaFold,AF-P45431-F1,https://alphafold.ebi.ac.uk/files/AF-P45431-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P45431-F1.cif
+Iron-regulated surface determinant protein B,http://www.ncbi.nlm.nih.gov/protein/Q2FZF0.1,Q2FZF0,,PDB,5D1X,https://files.rcsb.org/download/5D1X.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5D1X.cif
+Glutamate decarboxylase 2,Q05329,Q05329,,PDB,2OKK,https://files.rcsb.org/download/2OKK.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2OKK.cif
+Genome polyprotein,P27958,P27958,P27958,AlphaFold,AF-0000000365761508,https://alphafold.ebi.ac.uk/files/AF-0000000365761508-model_v1.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365761508.cif
+Natriuretic peptides B,P16860,P16860,P16860,PDB,3N56,https://files.rcsb.org/download/3N56.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3N56.cif
+Podoplanin,Q86YL7,Q86YL7,Q86YL7,PDB,7CQD,https://files.rcsb.org/download/7CQD.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7CQD.cif
+Nucleoporin NUP120,http://www.ncbi.nlm.nih.gov/protein/P35729.1,P35729,P35729,PDB,8TIE,https://files.rcsb.org/download/8TIE.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8TIE.cif
+B-lymphocyte antigen CD19,P15391,P15391,P15391,PDB,7JIC,https://files.rcsb.org/download/7JIC.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7JIC.cif
+Protective antigen,http://www.ncbi.nlm.nih.gov/protein/AAT98414.1,AAT98414,Q68GS1,AlphaFold,AF-Q68GS1-F1,https://alphafold.ebi.ac.uk/files/AF-Q68GS1-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q68GS1-F1.cif
+C-C chemokine receptor type 9,https://www.uniprot.org/uniprot/NM_031200,NM_031200,P51686,PDB,5LWE,https://files.rcsb.org/download/5LWE.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\5LWE.cif
+Bet v 1,http://www.ncbi.nlm.nih.gov/protein/CAB02158.1,CAB02158,Q96368,AlphaFold,AF-Q96368-F1,https://alphafold.ebi.ac.uk/files/AF-Q96368-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q96368-F1.cif
+Large envelope protein,http://www.ncbi.nlm.nih.gov/protein/P03140.3,P03140,,PDB,1WZ4,https://files.rcsb.org/download/1WZ4.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1WZ4.cif
+Minor capsid protein L2,http://www.ncbi.nlm.nih.gov/protein/P36744.1,P36744,P36744,AlphaFold,AF-0000000365832750,https://alphafold.ebi.ac.uk/files/AF-0000000365832750-model_v1.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365832750.cif
+"Troponin I, cardiac muscle",P19429,P19429,P19429,PDB,4Y99,https://files.rcsb.org/download/4Y99.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4Y99.cif
+Alpha-fetoprotein,P02771,P02771,,PDB,7YIM,https://files.rcsb.org/download/7YIM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7YIM.cif
+Major surface glycoprotein G,http://www.ncbi.nlm.nih.gov/protein/P27025.1,P27025,,PDB,6BLH,https://files.rcsb.org/download/6BLH.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6BLH.cif
+Protein OPG190,http://www.ncbi.nlm.nih.gov/protein/P0DTN2.1,P0DTN2,,PDB,8XS3,https://files.rcsb.org/download/8XS3.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8XS3.cif
+Enterotoxin family protein,http://www.ncbi.nlm.nih.gov/protein/P01552.1,P01552,P01552,PDB,1SE4,https://files.rcsb.org/download/1SE4.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1SE4.cif
+Large envelope protein,http://www.ncbi.nlm.nih.gov/protein/AAL25952.1,AAL25952,Q913A6,PDB,8YMK,https://files.rcsb.org/download/8YMK.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8YMK.cif
+Chromogranin-A,http://www.ncbi.nlm.nih.gov/protein/P26339.1,P26339,P26339,PDB,5DMK,https://files.rcsb.org/download/5DMK.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\5DMK.cif
+Neisseria adhesin A,http://www.ncbi.nlm.nih.gov/protein/AHW74788.1,AHW74788,X5F6M2,AlphaFold,AF-X5F6M2-F1,https://alphafold.ebi.ac.uk/files/AF-X5F6M2-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-X5F6M2-F1.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/P04578.2,P04578,,PDB,6PSA,https://files.rcsb.org/download/6PSA.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6PSA.cif
+CD44 antigen,P16070,P16070,P16070,PDB,2I83,https://files.rcsb.org/download/2I83.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2I83.cif
+Envelope glycoprotein gp160,Q9IJQ0,Q9IJQ0,,PDB,3LEX,https://files.rcsb.org/download/3LEX.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3LEX.cif
+Bet v 1,http://www.ncbi.nlm.nih.gov/protein/P15494.2,P15494,,PDB,9Y0A,https://files.rcsb.org/download/9Y0A.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9Y0A.cif
+Reticulocyte-binding protein homolog 5,http://www.ncbi.nlm.nih.gov/protein/XP_001351544.1,XP_001351544,Q8IFM5,PDB,8RZ2,https://files.rcsb.org/download/8RZ2.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8RZ2.cif
+Outer surface protein A,P0CL66,P0CL66,P0CL66,AlphaFold,AF-P0CL66-F1,https://alphafold.ebi.ac.uk/files/AF-P0CL66-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P0CL66-F1.cif
+Mucin-1,P15941,P15941,P15941,PDB,6BSC,https://files.rcsb.org/download/6BSC.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6BSC.cif
+Circumsporozoite protein,Q7K740,Q7K740,,PDB,7RXP,https://files.rcsb.org/download/7RXP.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7RXP.cif
+Protachykinin-1,P20366,P20366,P20366,PDB,2B19,https://files.rcsb.org/download/2B19.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2B19.cif
+T-cell surface glycoprotein CD3 epsilon chain,P07766,P07766,P07766,PDB,7FJE,https://files.rcsb.org/download/7FJE.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7FJE.cif
+"Major histocompatibility complex, class II, DQ beta 1",http://www.ncbi.nlm.nih.gov/protein/ANS15102.1,ANS15102,A0A1B1JIB9,AlphaFold,AF-A0A1B1JIB9-F1,https://alphafold.ebi.ac.uk/files/AF-A0A1B1JIB9-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-A0A1B1JIB9-F1.cif
+Hemagglutinin,http://www.ncbi.nlm.nih.gov/protein/Q91MA7.1,Q91MA7,,PDB,7QA4,https://files.rcsb.org/download/7QA4.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7QA4.cif
+Major prion protein homolog,http://www.ncbi.nlm.nih.gov/protein/NP_990796.1,NP_990796,P27177,PDB,1U3M,https://files.rcsb.org/download/1U3M.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1U3M.cif
+Antigen LACK,http://www.ncbi.nlm.nih.gov/protein/CAJ05732.1,CAJ05732,Q4Q7Y7,PDB,9FXO,https://files.rcsb.org/download/9FXO.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\9FXO.cif
+Neuronal-specific septin-3,Q9UH03,Q9UH03,Q9UH03,PDB,4Z54,https://files.rcsb.org/download/4Z54.cif,"failed: HTTPSConnectionPool(host='files.rcsb.org', port=443): Max retries exceeded with url: /download/4Z54.cif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))",D:\codeworkplace\others\data\target\raw\pdb\4Z54.cif
+Glycoprotein 42,P03205,P03205,P03205,PDB,3FD4,https://files.rcsb.org/download/3FD4.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3FD4.cif
+Type IV major pilin protein PilA,http://www.ncbi.nlm.nih.gov/protein/BAD90120.1,BAD90120,Q5DVX0,AlphaFold,AF-Q5DVX0-F1,https://alphafold.ebi.ac.uk/files/AF-Q5DVX0-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q5DVX0-F1.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/Q8J581,Q8J581,Q8J581,PDB,4J6R,https://files.rcsb.org/download/4J6R.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4J6R.cif
+Protective antigen,http://www.ncbi.nlm.nih.gov/protein/AAA22637.1,AAA22637,P13423,PDB,4H2A,https://files.rcsb.org/download/4H2A.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4H2A.cif
+Circumsporozoite protein (Fragment),http://www.ncbi.nlm.nih.gov/protein/P06914.1,P06914,P06914,AlphaFold,AF-P06914-F1,https://alphafold.ebi.ac.uk/files/AF-P06914-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P06914-F1.cif
+Amyloid-beta precursor protein,http://www.ncbi.nlm.nih.gov/protein/AAA51722.1,AAA51722,P05067,PDB,4PWQ,https://files.rcsb.org/download/4PWQ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4PWQ.cif
+Granulocyte-macrophage colony-stimulating factor,P04141,P04141,P04141,AlphaFold,AF-P04141-F1,https://alphafold.ebi.ac.uk/files/AF-P04141-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P04141-F1.cif
+Proprotein convertase subtilisin/kexin type 9,Q8NBP7,Q8NBP7,Q8NBP7,AlphaFold,AF-Q8NBP7-F1,https://alphafold.ebi.ac.uk/files/AF-Q8NBP7-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8NBP7-F1.cif
+Genome polyprotein,http://www.ncbi.nlm.nih.gov/protein/AAB67036.1,AAB67036,P27958,PDB,2XI3,https://files.rcsb.org/download/2XI3.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2XI3.cif
+Botulinum neurotoxin type A,http://www.ncbi.nlm.nih.gov/protein/P10844.3,P10844,P10844,AlphaFold,AF-P10844-F1,https://alphafold.ebi.ac.uk/files/AF-P10844-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P10844-F1.cif
+Coagulation factor VIII,http://www.ncbi.nlm.nih.gov/protein/AAA52420.1,AAA52420,P00451,PDB,7KWO,https://files.rcsb.org/download/7KWO.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7KWO.cif
+Catenin beta-1,P35222,P35222,P35222,PDB,2Z6H,https://files.rcsb.org/download/2Z6H.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2Z6H.cif
+Mucin-16,Q8WXI7,Q8WXI7,,PDB,8VRS,https://files.rcsb.org/download/8VRS.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8VRS.cif
+Genome polyprotein,http://www.ncbi.nlm.nih.gov/protein/AKC88489.1,AKC88489,A0A0E3UPZ3,PDB,7D6M,https://files.rcsb.org/download/7D6M.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7D6M.cif
+Envelope glycoprotein gp160,Q75760,Q75760,Q75760,PDB,7N6U,https://files.rcsb.org/download/7N6U.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7N6U.cif
+Transthyretin,P02766,P02766,P02766,PDB,6SUG,https://files.rcsb.org/download/6SUG.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6SUG.cif
+Alpha-synuclein,P37840,P37840,,PDB,9EUU,https://files.rcsb.org/download/9EUU.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9EUU.cif
+Pro-secreted protein ORF2,http://www.ncbi.nlm.nih.gov/protein/P33426.1,P33426,P33426,PDB,6LAT,https://files.rcsb.org/download/6LAT.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6LAT.cif
+Envelope glycoprotein B,http://www.ncbi.nlm.nih.gov/protein/P13201.1,P13201,,PDB,7KDD,https://files.rcsb.org/download/7KDD.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7KDD.cif
+Type III secretion protein PcrV,http://www.ncbi.nlm.nih.gov/protein/AAC45935.1,AAC45935,O30527,AlphaFold,AF-O30527-F1,https://alphafold.ebi.ac.uk/files/AF-O30527-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-O30527-F1.cif
+Dickkopf-related protein 1,O94907,O94907,O94907,PDB,3S2K,https://files.rcsb.org/download/3S2K.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3S2K.cif
+"Troponin I, cardiac muscle",http://www.ncbi.nlm.nih.gov/protein/CAA38102.1,CAA38102,P19429,PDB,4Y99,https://files.rcsb.org/download/4Y99.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4Y99.cif
+Genome polyprotein,Q01299,Q01299,Q01299,PDB,5O6A,https://files.rcsb.org/download/5O6A.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\5O6A.cif
+Major capsid protein L1,http://www.ncbi.nlm.nih.gov/protein/AAA46943.1,AAA46943,P03101,PDB,1DZL,https://files.rcsb.org/download/1DZL.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1DZL.cif
+Mesothelin,http://www.ncbi.nlm.nih.gov/protein/NP_005814.2,NP_005814,Q13421,PDB,8CYH,https://files.rcsb.org/download/8CYH.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8CYH.cif
+Receptor tyrosine-protein kinase erbB-2,P04626,P04626,,PDB,6BGT,https://files.rcsb.org/download/6BGT.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6BGT.cif
+,http://www.ncbi.nlm.nih.gov/protein/P18177.3,P18177,P18177,PDB,9OHF,https://files.rcsb.org/download/9OHF.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\9OHF.cif
+Superoxide dismutase [Cu-Zn],P00441,P00441,P00441,PDB,4A7U,https://files.rcsb.org/download/4A7U.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4A7U.cif
+Phl p 7,http://www.ncbi.nlm.nih.gov/protein/O82040.1,O82040,,AlphaFold,AF-O82040-F1,https://alphafold.ebi.ac.uk/files/AF-O82040-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-O82040-F1.cif
+DNA-directed RNA polymerase subunit beta',http://www.ncbi.nlm.nih.gov/protein/AAC43086.1,AAC43086,P0A8T7,AlphaFold,AF-P0A8T7-F1,https://alphafold.ebi.ac.uk/files/AF-P0A8T7-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P0A8T7-F1.cif
+Receptor tyrosine-protein kinase erbB-3,P21860,P21860,P21860,PDB,7MN5,https://files.rcsb.org/download/7MN5.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7MN5.cif
+M protein type 1,http://www.ncbi.nlm.nih.gov/protein/AAP32473.1,AAP32473,Q83XW0,AlphaFold,AF-Q83XW0-F1,https://alphafold.ebi.ac.uk/files/AF-Q83XW0-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q83XW0-F1.cif
+Matrix metalloproteinase-14,P50281,P50281,P50281,PDB,3C7X,https://files.rcsb.org/download/3C7X.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3C7X.cif
+Glycoprotein,http://www.ncbi.nlm.nih.gov/protein/AAA47204.1,AAA47204,P03524,PDB,3NFK,https://files.rcsb.org/download/3NFK.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3NFK.cif
+Mammaglobin-A,Q13296,Q13296,Q13296,AlphaFold,AF-Q13296-F1,https://alphafold.ebi.ac.uk/files/AF-Q13296-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q13296-F1.cif
+Major prion protein,P04925,P04925,P04925,PDB,7TD6,https://files.rcsb.org/download/7TD6.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7TD6.cif
+Tumor necrosis factor receptor superfamily member 13C,Q96RJ3,Q96RJ3,,PDB,8ZUK,https://files.rcsb.org/download/8ZUK.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8ZUK.cif
+Cathepsin B,P07858,P07858,P07858,PDB,3PBH,https://files.rcsb.org/download/3PBH.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3PBH.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/AFY13307.1,AFY13307,K9N5Q8,PDB,7X25,https://files.rcsb.org/download/7X25.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7X25.cif
+Ribosome-inactivating protein,http://www.ncbi.nlm.nih.gov/protein/ACZ56254.1,ACZ56254,D2JYS7,AlphaFold,AF-D2JYS7-F1,https://alphafold.ebi.ac.uk/files/AF-D2JYS7-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-D2JYS7-F1.cif
+Complement factor H,P08603,P08603,,PDB,2WII,https://files.rcsb.org/download/2WII.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2WII.cif
+DnaJ homolog subfamily B member 8,Q8NHS0,Q8NHS0,,PDB,2DMX,https://files.rcsb.org/download/2DMX.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2DMX.cif
+"60S acidic ribosomal protein P2, putative",http://www.ncbi.nlm.nih.gov/protein/CAA52943.1,CAA52943,Q26959,AlphaFold,AF-Q26959-F1,https://alphafold.ebi.ac.uk/files/AF-Q26959-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q26959-F1.cif
+Sclerostin,http://www.ncbi.nlm.nih.gov/protein/NP_077769.4,NP_077769,Q99P68,PDB,2KD3,https://files.rcsb.org/download/2KD3.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2KD3.cif
+Apolipoprotein B-100,http://www.ncbi.nlm.nih.gov/protein/P04114.1,P04114,,PDB,9COO,https://files.rcsb.org/download/9COO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9COO.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/Q6BC19,Q6BC19,,PDB,5FUU,https://files.rcsb.org/download/5FUU.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5FUU.cif
+Minor capsid protein L2,http://www.ncbi.nlm.nih.gov/protein/P03105.1,P03105,P03105,AlphaFold,AF-0000000365832084,https://alphafold.ebi.ac.uk/files/AF-0000000365832084-model_v1.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365832084.cif
+Glycophorin-A,http://www.ncbi.nlm.nih.gov/protein/ACA96789.1,ACA96789,P02724,PDB,7UZ3,https://files.rcsb.org/download/7UZ3.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7UZ3.cif
+Aggrus,http://www.ncbi.nlm.nih.gov/protein/NP_001028292.1,NP_001028292,Q402A0,AlphaFold,AF-Q402A0-F1,https://alphafold.ebi.ac.uk/files/AF-Q402A0-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q402A0-F1.cif
+External core antigen,Q9QMH8,Q9QMH8,Q9QMH8,PDB,3V6Z,https://files.rcsb.org/download/3V6Z.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3V6Z.cif
+Virion membrane protein OPG139,http://www.ncbi.nlm.nih.gov/protein/AAO89411.1,AAO89411,Q76ZQ4,AlphaFold,AF-0000000365772480,https://alphafold.ebi.ac.uk/files/AF-0000000365772480-model_v1.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365772480.cif
+Melanoma antigen preferentially expressed in tumors,P78395,P78395,,AlphaFold,AF-P78395-F1,https://alphafold.ebi.ac.uk/files/AF-P78395-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-P78395-F1.cif
+MHC class I polypeptide-related sequence B,Q29980,Q29980,Q29980,PDB,2WY3,https://files.rcsb.org/download/2WY3.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2WY3.cif
+Cholesteryl ester transfer protein,P11597,P11597,P11597,PDB,2OBD,https://files.rcsb.org/download/2OBD.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2OBD.cif
+External core antigen,Q9QAC5,Q9QAC5,Q9QAC5,PDB,4K7F,https://files.rcsb.org/download/4K7F.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4K7F.cif
+Genome polyprotein,http://www.ncbi.nlm.nih.gov/protein/AAA45534.1,AAA45534,P27958,PDB,2XI3,https://files.rcsb.org/download/2XI3.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2XI3.cif
+Alpha-galactosidase A,P06280,P06280,P06280,PDB,8K7F,https://files.rcsb.org/download/8K7F.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8K7F.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/P03378.1,P03378,,PDB,5DRZ,https://files.rcsb.org/download/5DRZ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5DRZ.cif
+Apolipoprotein A-I,P02647,P02647,P02647,PDB,8VXJ,https://files.rcsb.org/download/8VXJ.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8VXJ.cif
+Cellular tumor antigen p53,P04637,P04637,,PDB,8E7A,https://files.rcsb.org/download/8E7A.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8E7A.cif
+Merozoite surface protein 2,http://www.ncbi.nlm.nih.gov/protein/P50498.2,P50498,P50498,PDB,2MU8,https://files.rcsb.org/download/2MU8.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2MU8.cif
+Membrane-bound acylglycerophosphatidylinositol O-acyltransferase MBOAT7,Q96N66,Q96N66,Q96N66,PDB,8ERC,https://files.rcsb.org/download/8ERC.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8ERC.cif
+Zinc finger MYM-type protein 6,http://www.ncbi.nlm.nih.gov/protein/NP_009098.3,NP_009098,O95789,AlphaFold,AF-O95789-F1,https://alphafold.ebi.ac.uk/files/AF-O95789-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-O95789-F1.cif
+Hemagglutinin,http://www.ncbi.nlm.nih.gov/protein/AGL44438.1,AGL44438,R4NN21,PDB,5VAG,https://files.rcsb.org/download/5VAG.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5VAG.cif
+Killer toxin HM-1,http://www.ncbi.nlm.nih.gov/protein/P10410.2,P10410,P10410,AlphaFold,AF-P10410-F1,https://alphafold.ebi.ac.uk/files/AF-P10410-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P10410-F1.cif
+Triggering receptor expressed on myeloid cells 2,Q9NZC2,Q9NZC2,,AlphaFold,AF-Q9NZC2-F1,https://alphafold.ebi.ac.uk/files/AF-Q9NZC2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9NZC2-F1.cif
+Immunoglobulin heavy constant gamma 1,P01857,P01857,P01857,PDB,6YT7,https://files.rcsb.org/download/6YT7.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6YT7.cif
+Cancer/testis antigen 1,http://www.ncbi.nlm.nih.gov/protein/CAA05908.1,CAA05908,P78358,PDB,9C3E,https://files.rcsb.org/download/9C3E.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9C3E.cif
+Paxillin,P49023,P49023,,AlphaFold,AF-P49023-F1,https://alphafold.ebi.ac.uk/files/AF-P49023-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-P49023-F1.cif
+Cellular tumor antigen p53,E7EMR6,E7EMR6,E7EMR6,AlphaFold,AF-E7EMR6-F1,https://alphafold.ebi.ac.uk/files/AF-E7EMR6-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-E7EMR6-F1.cif
+Protein-arginine deiminase type-2,Q9Y2J8,Q9Y2J8,Q9Y2J8,PDB,9OVQ,https://files.rcsb.org/download/9OVQ.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\9OVQ.cif
+Islet amyloid polypeptide,P12968,P12968,P12968,AlphaFold,AF-P12968-F1,https://alphafold.ebi.ac.uk/files/AF-P12968-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P12968-F1.cif
+Genome polyprotein,Q5EG65,Q5EG65,Q5EG65,PDB,5VXR,https://files.rcsb.org/download/5VXR.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\5VXR.cif
+CD99 antigen,P14209,P14209,P14209,PDB,7SFX,https://files.rcsb.org/download/7SFX.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7SFX.cif
+Rotatin,http://www.ncbi.nlm.nih.gov/protein/NP_775901.3,NP_775901,Q86VV8,AlphaFold,AF-Q86VV8-F1,https://alphafold.ebi.ac.uk/files/AF-Q86VV8-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q86VV8-F1.cif
+Small G protein signaling modulator 3,http://www.ncbi.nlm.nih.gov/protein/NP_056520.2,NP_056520,Q96HU1,AlphaFold,AF-Q96HU1-F1,https://alphafold.ebi.ac.uk/files/AF-Q96HU1-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q96HU1-F1.cif
+Potassium voltage-gated channel subfamily KQT member 3,http://www.ncbi.nlm.nih.gov/protein/NP_004510.1,NP_004510,O43525,PDB,5J03,https://files.rcsb.org/download/5J03.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\5J03.cif
+Titin,Q8WZ42,Q8WZ42,,PDB,5JDD,https://files.rcsb.org/download/5JDD.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5JDD.cif
+Nucleoprotein,P0DTC9,P0DTC9,,PDB,9CJ6,https://files.rcsb.org/download/9CJ6.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9CJ6.cif
+Fusion glycoprotein F0,W8RJF9,W8RJF9,W8RJF9,PDB,8W3N,https://files.rcsb.org/download/8W3N.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8W3N.cif
+Sclerostin,http://www.ncbi.nlm.nih.gov/protein/AAQ88990.1,AAQ88990,Q9BQB4,PDB,2K8P,https://files.rcsb.org/download/2K8P.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2K8P.cif
+Erythropoietin,P01588,P01588,P01588,PDB,1EER,https://files.rcsb.org/download/1EER.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1EER.cif
+L-dopachrome tautomerase,P29812,P29812,P29812,AlphaFold,AF-P29812-F1,https://alphafold.ebi.ac.uk/files/AF-P29812-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P29812-F1.cif
+Hemagglutinin,P03435,P03435,P03435,PDB,8YH0,https://files.rcsb.org/download/8YH0.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8YH0.cif
+Outer surface protein C,http://www.ncbi.nlm.nih.gov/protein/Q07337.1,Q07337,Q07337,AlphaFold,AF-Q07337-F1,https://alphafold.ebi.ac.uk/files/AF-Q07337-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q07337-F1.cif
+"Major outer membrane porin, serovar D",Q46409,Q46409,Q46409,AlphaFold,AF-Q46409-F1,https://alphafold.ebi.ac.uk/files/AF-Q46409-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q46409-F1.cif
+Leukocyte immunoglobulin-like receptor subfamily B member 4,A0A0A0MQW7,A0A0A0MQW7,A0A0A0MQW7,AlphaFold,AF-A0A0A0MQW7-F1,https://alphafold.ebi.ac.uk/files/AF-A0A0A0MQW7-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-A0A0A0MQW7-F1.cif
+Serum amyloid A-2 protein,http://www.ncbi.nlm.nih.gov/protein/AAA40085.1,AAA40085,P05367,PDB,7OVT,https://files.rcsb.org/download/7OVT.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7OVT.cif
+Immunoglobulin heavy constant epsilon,P01854,P01854,P01854,PDB,1O0V,https://files.rcsb.org/download/1O0V.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1O0V.cif
+Receptor tyrosine-protein kinase erbB-4,Q15303,Q15303,Q15303,PDB,3U9U,https://files.rcsb.org/download/3U9U.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3U9U.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/YP_005352838.1,YP_005352838,H9BQZ2,AlphaFold,AF-0000000365795471,https://alphafold.ebi.ac.uk/files/AF-0000000365795471-model_v1.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365795471.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/YP_002308506.1,YP_002308506,B6VDY7,AlphaFold,AF-0000000365787033,https://alphafold.ebi.ac.uk/files/AF-0000000365787033-model_v1.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365787033.cif
+Glutamate carboxypeptidase 2,Q04609,Q04609,,PDB,5O5T,https://files.rcsb.org/download/5O5T.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5O5T.cif
+Serotransferrin,http://www.ncbi.nlm.nih.gov/protein/AAB22049.1,AAB22049,P02787,PDB,3V83,https://files.rcsb.org/download/3V83.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3V83.cif
+Genome polyprotein,P26660,P26660,P26660,PDB,1YUY,https://files.rcsb.org/download/1YUY.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1YUY.cif
+Bacteriorhodopsin-I,http://www.ncbi.nlm.nih.gov/protein/Q5UXY6.1,Q5UXY6,Q5UXY6,PDB,4PXK,https://files.rcsb.org/download/4PXK.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4PXK.cif
+Paired mesoderm homeobox protein 2B,Q99453,Q99453,,PDB,8PTL,https://files.rcsb.org/download/8PTL.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8PTL.cif
+Defensin alpha 5,Q01523,Q01523,Q01523,PDB,4RBX,https://files.rcsb.org/download/4RBX.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4RBX.cif
+Crystaline entomocidal protoxin,http://www.ncbi.nlm.nih.gov/protein/AAQ88259.1,AAQ88259,Q6EIX3,AlphaFold,AF-Q6EIX3-F1,https://alphafold.ebi.ac.uk/files/AF-Q6EIX3-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q6EIX3-F1.cif
+Circumsporozoite protein,http://www.ncbi.nlm.nih.gov/protein/AAA29526.1,AAA29526,P08677,AlphaFold,AF-P08677-F1,https://alphafold.ebi.ac.uk/files/AF-P08677-F1-model_v6.cif,"failed: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P08677-F1-model_v6.cif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))",D:\codeworkplace\others\data\target\raw\alphafold\AF-P08677-F1.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/P19550.1,P19550,,PDB,8FAD,https://files.rcsb.org/download/8FAD.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8FAD.cif
+Structural polyprotein,http://www.ncbi.nlm.nih.gov/protein/AAO33335.1,AAO33335,Q8QZ72,PDB,6W2U,https://files.rcsb.org/download/6W2U.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6W2U.cif
+Rho GTPase-activating protein 45,http://www.ncbi.nlm.nih.gov/protein/AAH65223.1,AAH65223,Q92619,PDB,3D25,https://files.rcsb.org/download/3D25.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3D25.cif
+Envelope glycoprotein,http://www.ncbi.nlm.nih.gov/protein/P35253.1,P35253,,PDB,9NJL,https://files.rcsb.org/download/9NJL.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9NJL.cif
+X-ray repair cross-complementing protein 5,P13010,P13010,,PDB,7ZYG,https://files.rcsb.org/download/7ZYG.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7ZYG.cif
+Major prion protein homolog,http://www.ncbi.nlm.nih.gov/protein/NP_990796.2,NP_990796,P27177,PDB,1U3M,https://files.rcsb.org/download/1U3M.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1U3M.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/P05880.1,P05880,,PDB,2FX7,https://files.rcsb.org/download/2FX7.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2FX7.cif
+Protein Wnt-6,Q9Y6F9,Q9Y6F9,Q9Y6F9,AlphaFold,AF-Q9Y6F9-F1,https://alphafold.ebi.ac.uk/files/AF-Q9Y6F9-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9Y6F9-F1.cif
+Gag-Pol polyprotein,P04585,P04585,P04585,PDB,7DPQ,https://files.rcsb.org/download/7DPQ.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7DPQ.cif
+,http://www.ncbi.nlm.nih.gov/protein/QVL91811.1,QVL91811,A0A8E6CMP0,PDB,7USA,https://files.rcsb.org/download/7USA.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7USA.cif
+Natriuretic peptides B,http://www.ncbi.nlm.nih.gov/protein/NP_002512.1,NP_002512,P16860,PDB,3N56,https://files.rcsb.org/download/3N56.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3N56.cif
+Genome polyprotein,http://www.ncbi.nlm.nih.gov/protein/AAK67712.1,AAK67712,Q91H74,PDB,7I29,https://files.rcsb.org/download/7I29.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7I29.cif
+Melanoma-associated antigen 4,P43358,P43358,,PDB,2WA0,https://files.rcsb.org/download/2WA0.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2WA0.cif
+Tyrosine-protein kinase transmembrane receptor ROR2,http://www.ncbi.nlm.nih.gov/protein/AAI30523.1,AAI30523,A1L4F5,AlphaFold,AF-A1L4F5-F1,https://alphafold.ebi.ac.uk/files/AF-A1L4F5-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-A1L4F5-F1.cif
+Microtubule-associated protein tau,http://www.ncbi.nlm.nih.gov/protein/NP_005901.2,NP_005901,P10636,PDB,5E2W,https://files.rcsb.org/download/5E2W.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5E2W.cif
+"KRAS proto-oncogene, GTPase",G3V4K2,G3V4K2,,AlphaFold,AF-G3V4K2-F1,https://alphafold.ebi.ac.uk/files/AF-G3V4K2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-G3V4K2-F1.cif
+Complement C1q subcomponent subunit A,P02745,P02745,,PDB,6Z6V,https://files.rcsb.org/download/6Z6V.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6Z6V.cif
+Amyloid-beta precursor protein,http://www.ncbi.nlm.nih.gov/protein/AAB59502.1,AAB59502,P05067,PDB,4PWQ,https://files.rcsb.org/download/4PWQ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4PWQ.cif
+Entry-fusion complex associated protein OPG095,http://www.ncbi.nlm.nih.gov/protein/P07612.3,P07612,P07612,PDB,1YPY,https://files.rcsb.org/download/1YPY.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1YPY.cif
+Myelin-oligodendrocyte glycoprotein,http://www.ncbi.nlm.nih.gov/protein/AAA03180.1,AAA03180,Q61885,PDB,1PY9,https://files.rcsb.org/download/1PY9.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1PY9.cif
+Glycophorin-A,P02724,P02724,P02724,PDB,7UZ3,https://files.rcsb.org/download/7UZ3.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7UZ3.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/AAP13441.1,AAP13441,P59594,PDB,8H0X,https://files.rcsb.org/download/8H0X.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8H0X.cif
+Fibronectin-binding protein A,http://www.ncbi.nlm.nih.gov/protein/P14738.1,P14738,P14738,PDB,4B60,https://files.rcsb.org/download/4B60.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4B60.cif
+Thyroglobulin,P01266,P01266,P01266,PDB,7B75,https://files.rcsb.org/download/7B75.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7B75.cif
+Envelope glycoprotein,http://www.ncbi.nlm.nih.gov/protein/Q05320.1,Q05320,Q05320,PDB,7SSQ,https://files.rcsb.org/download/7SSQ.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7SSQ.cif
+Circumsporozoite protein,http://www.ncbi.nlm.nih.gov/protein/P23093.1,P23093,P23093,PDB,6X8S,https://files.rcsb.org/download/6X8S.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6X8S.cif
+Huntingtin,http://www.ncbi.nlm.nih.gov/protein/NP_002102.4,NP_002102,P42858,PDB,6RMH,https://files.rcsb.org/download/6RMH.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6RMH.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/P20871.1,P20871,,PDB,4R2G,https://files.rcsb.org/download/4R2G.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4R2G.cif
+Enterotoxin family protein,http://www.ncbi.nlm.nih.gov/protein/ABF93356.1,ABF93356,Q199U3,AlphaFold,AF-Q199U3-F1,https://alphafold.ebi.ac.uk/files/AF-Q199U3-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q199U3-F1.cif
+Alpha-S1-casein,P02662,P02662,P02662,AlphaFold,AF-P02662-F1,https://alphafold.ebi.ac.uk/files/AF-P02662-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P02662-F1.cif
+Regulatory protein E2,http://www.ncbi.nlm.nih.gov/protein/P03120.1,P03120,P03120,PDB,2NNU,https://files.rcsb.org/download/2NNU.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2NNU.cif
+Cathelicidin-4,http://www.ncbi.nlm.nih.gov/protein/P33046.1,P33046,P33046,PDB,1QX9,https://files.rcsb.org/download/1QX9.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1QX9.cif
+Major outer membrane protein P.IA,http://www.ncbi.nlm.nih.gov/protein/AAF42492.1,AAF42492,Q9R3Q6,AlphaFold,AF-Q9R3Q6-F1,https://alphafold.ebi.ac.uk/files/AF-Q9R3Q6-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9R3Q6-F1.cif
+Sulfhydryl oxidase 1,http://www.ncbi.nlm.nih.gov/protein/AAI00024.1,AAI00024,O00391,PDB,3LLK,https://files.rcsb.org/download/3LLK.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3LLK.cif
+"Terminase, large subunit",http://www.ncbi.nlm.nih.gov/protein/P26745.1,P26745,,PDB,4DKW,https://files.rcsb.org/download/4DKW.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4DKW.cif
+Apoptosis regulator BAX,Q07812,Q07812,Q07812,PDB,4S0O,https://files.rcsb.org/download/4S0O.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4S0O.cif
+Calreticulin,P27797,P27797,,PDB,8TZO,https://files.rcsb.org/download/8TZO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8TZO.cif
+Surface protein P113,Q8ILP3,Q8ILP3,Q8ILP3,PDB,9LPT,https://files.rcsb.org/download/9LPT.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\9LPT.cif
+Fusion glycoprotein F0,http://www.ncbi.nlm.nih.gov/protein/P12568.1,P12568,P12568,PDB,8T7A,https://files.rcsb.org/download/8T7A.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8T7A.cif
+Complement C1q subcomponent subunit B,http://www.ncbi.nlm.nih.gov/protein/CAA26880.1,CAA26880,P02746,PDB,5HKJ,https://files.rcsb.org/download/5HKJ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5HKJ.cif
+,http://www.ncbi.nlm.nih.gov/protein/P16154.2,P16154,P16154,PDB,7POG,https://files.rcsb.org/download/7POG.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7POG.cif
+Large envelope protein,Q2EID8,Q2EID8,Q2EID8,PDB,2EH8,https://files.rcsb.org/download/2EH8.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2EH8.cif
+Receptor-type tyrosine-protein phosphatase-like N,Q16849,Q16849,Q16849,PDB,2I1Y,https://files.rcsb.org/download/2I1Y.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2I1Y.cif
+Genome polyprotein,http://www.ncbi.nlm.nih.gov/protein/AAG45435.1,AAG45435,P09866,PDB,7A3Q,https://files.rcsb.org/download/7A3Q.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7A3Q.cif
+Envelope glycoprotein,http://www.ncbi.nlm.nih.gov/protein/AAB81004.1,AAB81004,Q05320,PDB,7SSQ,https://files.rcsb.org/download/7SSQ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7SSQ.cif
+Proteinase-activated receptor 4,Q96RI0,Q96RI0,Q96RI0,PDB,3QDZ,https://files.rcsb.org/download/3QDZ.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3QDZ.cif
+Insulin-2,http://www.ncbi.nlm.nih.gov/protein/P01326.1,P01326,P01326,AlphaFold,AF-P01326-F1,https://alphafold.ebi.ac.uk/files/AF-P01326-F1-model_v6.cif,"failed: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P01326-F1-model_v6.cif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))",D:\codeworkplace\others\data\target\raw\alphafold\AF-P01326-F1.cif
+Hemagglutinin,P03452,P03452,P03452,PDB,5VLI,https://files.rcsb.org/download/5VLI.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\5VLI.cif
+"Asparagine--tRNA ligase, cytoplasmic",http://www.ncbi.nlm.nih.gov/protein/P10723.1,P10723,P10723,PDB,2KQR,https://files.rcsb.org/download/2KQR.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2KQR.cif
+"Fibronectin binding protein B, putative",Q53682,Q53682,Q53682,AlphaFold,AF-Q53682-F1,https://alphafold.ebi.ac.uk/files/AF-Q53682-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q53682-F1.cif
+Type IV major pilin protein PilA,http://www.ncbi.nlm.nih.gov/protein/AAM44066.1,AAM44066,Q93PL5,AlphaFold,AF-Q93PL5-F1,https://alphafold.ebi.ac.uk/files/AF-Q93PL5-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q93PL5-F1.cif
+Epidermal growth factor receptor,P00533,P00533,P00533,PDB,8PO4,https://files.rcsb.org/download/8PO4.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8PO4.cif
+Type IV major pilin protein PilA,http://www.ncbi.nlm.nih.gov/protein/AAC63060.1,AAC63060,P17836,PDB,8V7P,https://files.rcsb.org/download/8V7P.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8V7P.cif
+Cartilage oligomeric matrix protein,http://www.ncbi.nlm.nih.gov/protein/P35444.1,P35444,P35444,PDB,1FBM,https://files.rcsb.org/download/1FBM.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1FBM.cif
+Epstein-Barr nuclear antigen 1,P03211,P03211,,PDB,7KE3,https://files.rcsb.org/download/7KE3.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7KE3.cif
+Zinc finger and SCAN domain-containing protein 18,Q8TBC5,Q8TBC5,Q8TBC5,AlphaFold,AF-Q8TBC5-F1,https://alphafold.ebi.ac.uk/files/AF-Q8TBC5-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8TBC5-F1.cif
+Fructose-bisphosphate aldolase C,P09972,P09972,P09972,AlphaFold,AF-P09972-F1,https://alphafold.ebi.ac.uk/files/AF-P09972-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P09972-F1.cif
+Envelope glycoprotein gp160,http://www.ncbi.nlm.nih.gov/protein/Q73372.2,Q73372,,PDB,4R4H,https://files.rcsb.org/download/4R4H.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4R4H.cif
+Mucin-16,http://www.ncbi.nlm.nih.gov/protein/Q8WXI7.2,Q8WXI7,Q8WXI7,PDB,8VRS,https://files.rcsb.org/download/8VRS.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8VRS.cif
+Minor capsid protein p49,http://www.ncbi.nlm.nih.gov/protein/Q65165.1,Q65165,Q65165,AlphaFold,AF-0000000365760495,https://alphafold.ebi.ac.uk/files/AF-0000000365760495-model_v1.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365760495.cif
+CCN family member 1,http://www.ncbi.nlm.nih.gov/protein/AAG59863.1,AAG59863,O00622,PDB,4D0Z,https://files.rcsb.org/download/4D0Z.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4D0Z.cif
+Protein SSX2,Q16385,Q16385,,PDB,8HQY,https://files.rcsb.org/download/8HQY.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8HQY.cif
+Thermonuclease,http://www.ncbi.nlm.nih.gov/protein/P00644.1,P00644,P00644,AlphaFold,AF-P00644-F1,https://alphafold.ebi.ac.uk/files/AF-P00644-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P00644-F1.cif
+C-C chemokine receptor type 5,P51681,P51681,P51681,PDB,7O7F,https://files.rcsb.org/download/7O7F.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\7O7F.cif
+Major outer membrane protein P.IA,http://www.ncbi.nlm.nih.gov/protein/AAC63888.1,AAC63888,Q9R3C9,AlphaFold,AF-Q9R3C9-F1,https://alphafold.ebi.ac.uk/files/AF-Q9R3C9-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9R3C9-F1.cif
+B-lymphocyte antigen CD20,P11836,P11836,P11836,PDB,8VGN,https://files.rcsb.org/download/8VGN.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8VGN.cif
+Mucin-1,http://www.ncbi.nlm.nih.gov/protein/AAB53150.1,AAB53150,P15941,PDB,6BSC,https://files.rcsb.org/download/6BSC.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6BSC.cif
+Circumsporozoite protein,http://www.ncbi.nlm.nih.gov/protein/AAA29506.1,AAA29506,Q26166,AlphaFold,AF-Q26166-F1,https://alphafold.ebi.ac.uk/files/AF-Q26166-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q26166-F1.cif
+Aldo-keto reductase family 1 member B10,O60218,O60218,O60218,PDB,4WEV,https://files.rcsb.org/download/4WEV.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\4WEV.cif
+"Isocitrate dehydrogenase [NADP], mitochondrial",P48735,P48735,,PDB,5I96,https://files.rcsb.org/download/5I96.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5I96.cif
+Protein phosphatase 1 regulatory subunit 14C,http://www.ncbi.nlm.nih.gov/protein/Q8TAE6.3,Q8TAE6,Q8TAE6,AlphaFold,AF-Q8TAE6-F1,https://alphafold.ebi.ac.uk/files/AF-Q8TAE6-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8TAE6-F1.cif
+Major outer membrane protein P.IA,http://www.ncbi.nlm.nih.gov/protein/CAA40469.1,CAA40469,Q99120,AlphaFold,AF-Q99120-F1,https://alphafold.ebi.ac.uk/files/AF-Q99120-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q99120-F1.cif
+Protein E7,P03129,P03129,,PDB,7SR0,https://files.rcsb.org/download/7SR0.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7SR0.cif
+Beta-1 adrenergic receptor,http://www.ncbi.nlm.nih.gov/protein/AAD53696.1,AAD53696,P08588,PDB,9L84,https://files.rcsb.org/download/9L84.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\9L84.cif
+Zinc finger protein 40,http://www.ncbi.nlm.nih.gov/protein/CAA35798.1,CAA35798,P15822,PDB,1BBO,https://files.rcsb.org/download/1BBO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1BBO.cif
+Glutamate receptor-interacting protein 1,http://www.ncbi.nlm.nih.gov/protein/Q9Y3R0.2,Q9Y3R0,Q9Y3R0,PDB,2JIL,https://files.rcsb.org/download/2JIL.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2JIL.cif
+Alpha-fetoprotein,http://www.ncbi.nlm.nih.gov/protein/NP_001125.1,NP_001125,P02771,PDB,7YIM,https://files.rcsb.org/download/7YIM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7YIM.cif
+Isoform H7 of Myeloperoxidase,http://www.ncbi.nlm.nih.gov/protein/CAA33438.1,CAA33438,P05164,PDB,5MFA,https://files.rcsb.org/download/5MFA.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5MFA.cif
+Ankyrin repeat domain-containing protein 30A,http://www.ncbi.nlm.nih.gov/protein/AAK27325.1,AAK27325,Q9BXX3,PDB,6R2L,https://files.rcsb.org/download/6R2L.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6R2L.cif
+Cancer/testis antigen 1,P78358,P78358,,PDB,9C3E,https://files.rcsb.org/download/9C3E.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9C3E.cif
+Enoyl-[acyl-carrier-protein] reductase [NADH],P9WGR1,P9WGR1,,PDB,4TRO,https://files.rcsb.org/download/4TRO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4TRO.cif
+Small nuclear ribonucleoprotein-associated proteins B and B',http://www.ncbi.nlm.nih.gov/protein/AAA36578.1,AAA36578,P14678,PDB,7EVO,https://files.rcsb.org/download/7EVO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7EVO.cif
+Wilms tumor protein,P19544,P19544,,PDB,7SR5,https://files.rcsb.org/download/7SR5.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7SR5.cif
+Telomerase reverse transcriptase,O14746,O14746,,PDB,7QXA,https://files.rcsb.org/download/7QXA.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7QXA.cif
+Melanoma-associated antigen 3,P43357,P43357,,AlphaFold,AF-P43357-F1,https://alphafold.ebi.ac.uk/files/AF-P43357-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-P43357-F1.cif
+Protein Tax-1,http://www.ncbi.nlm.nih.gov/protein/P0C213.1,P0C213,,PDB,4E5X,https://files.rcsb.org/download/4E5X.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4E5X.cif
+Zinc finger protein 395,Q9H8N7,Q9H8N7,,AlphaFold,AF-Q9H8N7-F1,https://alphafold.ebi.ac.uk/files/AF-Q9H8N7-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9H8N7-F1.cif
+Melanoma antigen recognized by T-cells 1,Q16655,Q16655,,PDB,3L6F,https://files.rcsb.org/download/3L6F.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3L6F.cif
+Homeodomain-interacting protein kinase 3,http://www.ncbi.nlm.nih.gov/protein/BAF85698.1,BAF85698,A8KAE4,AlphaFold,AF-A8KAE4-F1,https://alphafold.ebi.ac.uk/files/AF-A8KAE4-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-A8KAE4-F1.cif
+Cullin-1,Q13616,Q13616,,PDB,1U6G,https://files.rcsb.org/download/1U6G.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1U6G.cif
+Ovostatin homolog 1,Q6IE37,Q6IE37,,AlphaFold,AF-Q6IE37-F1,https://alphafold.ebi.ac.uk/files/AF-Q6IE37-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q6IE37-F1.cif
+Selenocysteine insertion sequence-binding protein 2-like,Q93073,Q93073,,AlphaFold,AF-Q93073-F1,https://alphafold.ebi.ac.uk/files/AF-Q93073-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q93073-F1.cif
+Condensin complex subunit 1,Q15021,Q15021,,AlphaFold,AF-Q15021-F1,https://alphafold.ebi.ac.uk/files/AF-Q15021-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q15021-F1.cif
+Basic helix-loop-helix domain-containing protein USF3,Q68DE3,Q68DE3,,AlphaFold,AF-Q68DE3-F1,https://alphafold.ebi.ac.uk/files/AF-Q68DE3-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q68DE3-F1.cif
+Phospholipid-transporting ATPase IC,O43520,O43520,,PDB,8OX7,https://files.rcsb.org/download/8OX7.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8OX7.cif
+2-oxoglutarate dehydrogenase complex component E1,Q60597,Q60597,Q60597,PDB,3TF7,https://files.rcsb.org/download/3TF7.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3TF7.cif
+KICSTOR complex protein kaptin,http://www.ncbi.nlm.nih.gov/protein/AAD39358.1,AAD39358,Q9Y664,PDB,9VAN,https://files.rcsb.org/download/9VAN.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9VAN.cif
+Protein Tax-1,http://www.ncbi.nlm.nih.gov/protein/P14079.2,P14079,,PDB,2AV1,https://files.rcsb.org/download/2AV1.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2AV1.cif
+N-acetylated-alpha-linked acidic dipeptidase 2,Q9Y3Q0,Q9Y3Q0,,PDB,3FED,https://files.rcsb.org/download/3FED.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3FED.cif
+CLIP-associating protein 2,O75122,O75122,,PDB,3WOY,https://files.rcsb.org/download/3WOY.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3WOY.cif
+Potassium channel subfamily K member 13,Q9HB14,Q9HB14,,PDB,9M9M,https://files.rcsb.org/download/9M9M.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9M9M.cif
+Cholecystokinin receptor type A,P32238,P32238,,PDB,7EZM,https://files.rcsb.org/download/7EZM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7EZM.cif
+Fibroblast growth factor 12,P61328,P61328,,PDB,4JQ0,https://files.rcsb.org/download/4JQ0.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4JQ0.cif
+CLIP-associating protein 1,Q7Z460,Q7Z460,,PDB,6MQ7,https://files.rcsb.org/download/6MQ7.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6MQ7.cif
+Non-homologous end joining factor IFFO1,Q0D2I5,Q0D2I5,,PDB,6ABO,https://files.rcsb.org/download/6ABO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6ABO.cif
+Protein-lysine N-methyltransferase SMYD4,Q8IYR2,Q8IYR2,,AlphaFold,AF-Q8IYR2-F1,https://alphafold.ebi.ac.uk/files/AF-Q8IYR2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8IYR2-F1.cif
+Nucleoprotein,Q5MQC6,Q5MQC6,,PDB,7N45,https://files.rcsb.org/download/7N45.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7N45.cif
+Gag polyprotein,http://www.ncbi.nlm.nih.gov/protein/P04591.3,P04591,,PDB,7ASL,https://files.rcsb.org/download/7ASL.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7ASL.cif
+Zinc finger protein 710,Q8N1W2,Q8N1W2,,AlphaFold,AF-Q8N1W2-F1,https://alphafold.ebi.ac.uk/files/AF-Q8N1W2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8N1W2-F1.cif
+Transmembrane protein 131-like,A2VDJ0,A2VDJ0,,AlphaFold,AF-A2VDJ0-F1,https://alphafold.ebi.ac.uk/files/AF-A2VDJ0-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-A2VDJ0-F1.cif
+Protein bicaudal D homolog 2,Q8TD16,Q8TD16,,PDB,6PSE,https://files.rcsb.org/download/6PSE.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6PSE.cif
+Telomerase Cajal body protein 1,Q9BUR4,Q9BUR4,,PDB,8OUE,https://files.rcsb.org/download/8OUE.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8OUE.cif
+Melanoma antigen recognized by T-cells 1,U06654,U06654,Q16655,PDB,3L6F,https://files.rcsb.org/download/3L6F.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3L6F.cif
+WD repeat-containing protein 17,Q8IZU2,Q8IZU2,,AlphaFold,AF-Q8IZU2-F1,https://alphafold.ebi.ac.uk/files/AF-Q8IZU2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8IZU2-F1.cif
+UDP-glucose:glycoprotein glucosyltransferase 2,Q9NYU1,Q9NYU1,,AlphaFold,AF-Q9NYU1-F1,https://alphafold.ebi.ac.uk/files/AF-Q9NYU1-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9NYU1-F1.cif
+HERV-H LTR-associating protein 1,C9JL84,C9JL84,,AlphaFold,AF-C9JL84-F1,https://alphafold.ebi.ac.uk/files/AF-C9JL84-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-C9JL84-F1.cif
+"Cytochrome c oxidase subunit 7A2, mitochondrial",http://www.ncbi.nlm.nih.gov/protein/AAI00854.1,AAI00854,Q496I0,AlphaFold,AF-Q496I0-F1,https://alphafold.ebi.ac.uk/files/AF-Q496I0-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q496I0-F1.cif
+Glutamine and serine-rich protein 1,Q2KHR3,Q2KHR3,,AlphaFold,AF-Q2KHR3-F1,https://alphafold.ebi.ac.uk/files/AF-Q2KHR3-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q2KHR3-F1.cif
+Purkinje cell protein 2 homolog,http://www.ncbi.nlm.nih.gov/protein/Q8IVA1.2,Q8IVA1,,AlphaFold,AF-Q8IVA1-F1,https://alphafold.ebi.ac.uk/files/AF-Q8IVA1-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8IVA1-F1.cif
+Vacuolar protein sorting-associated protein VTA1 homolog,Q9NP79,Q9NP79,,PDB,2LXL,https://files.rcsb.org/download/2LXL.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2LXL.cif
+Short transient receptor potential channel 4,Q9UBN4,Q9UBN4,,PDB,8WPN,https://files.rcsb.org/download/8WPN.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8WPN.cif
+VIP36-like protein,http://www.ncbi.nlm.nih.gov/protein/BAG35181.1,BAG35181,B2R5N4,AlphaFold,AF-B2R5N4-F1,https://alphafold.ebi.ac.uk/files/AF-B2R5N4-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-B2R5N4-F1.cif
+Electrogenic sodium bicarbonate cotransporter 4,Q9BY07,Q9BY07,,AlphaFold,AF-Q9BY07-F1,https://alphafold.ebi.ac.uk/files/AF-Q9BY07-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9BY07-F1.cif
+Zinc finger SWIM domain-containing protein 8,A7E2V4,A7E2V4,,PDB,9RWZ,https://files.rcsb.org/download/9RWZ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9RWZ.cif
+Putative sodium-coupled neutral amino acid transporter 11,http://www.ncbi.nlm.nih.gov/protein/NP_001338466.1,NP_001338466,A0A8I5QKK7,AlphaFold,AF-A0A8I5QKK7-F1,https://alphafold.ebi.ac.uk/files/AF-A0A8I5QKK7-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-A0A8I5QKK7-F1.cif
+SH3 domain and tetratricopeptide repeat-containing protein 2,Q8TF17,Q8TF17,,AlphaFold,AF-Q8TF17-F1,https://alphafold.ebi.ac.uk/files/AF-Q8TF17-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8TF17-F1.cif
+Melatonin-related receptor,Q13585,Q13585,,PDB,9L9O,https://files.rcsb.org/download/9L9O.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9L9O.cif
+Epstein-Barr nuclear antigen 6,P03204,P03204,,PDB,3DX7,https://files.rcsb.org/download/3DX7.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3DX7.cif
+Zinc transporter ZIP6,Q13433,Q13433,,AlphaFold,AF-Q13433-F1,https://alphafold.ebi.ac.uk/files/AF-Q13433-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q13433-F1.cif
+Cytochrome c domain-containing protein,http://www.ncbi.nlm.nih.gov/protein/P00039.2,P00039,P00039,PDB,3QIB,https://files.rcsb.org/download/3QIB.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\3QIB.cif
+EF-hand calcium-binding domain-containing protein 13,Q8IY85,Q8IY85,,AlphaFold,AF-Q8IY85-F1,https://alphafold.ebi.ac.uk/files/AF-Q8IY85-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8IY85-F1.cif
+Protein O-mannosyl-transferase 1,Q9Y6A1,Q9Y6A1,,AlphaFold,AF-Q9Y6A1-F1,https://alphafold.ebi.ac.uk/files/AF-Q9Y6A1-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9Y6A1-F1.cif
+26S proteasome non-ATPase regulatory subunit 7,http://www.ncbi.nlm.nih.gov/protein/BAG37774.1,BAG37774,B2RD27,AlphaFold,AF-B2RD27-F1,https://alphafold.ebi.ac.uk/files/AF-B2RD27-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-B2RD27-F1.cif
+Signal peptidase complex subunit 3,P61009,P61009,,PDB,7P2P,https://files.rcsb.org/download/7P2P.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7P2P.cif
+"Putative cytochrome c oxidase subunit 7A3, mitochondrial",O60397,O60397,,AlphaFold,AF-O60397-F1,https://alphafold.ebi.ac.uk/files/AF-O60397-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-O60397-F1.cif
+"Complex I assembly factor TIMMDC1, mitochondrial",Q9NPL8,Q9NPL8,,AlphaFold,AF-Q9NPL8-F1,https://alphafold.ebi.ac.uk/files/AF-Q9NPL8-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9NPL8-F1.cif
+Large ribosomal subunit protein uL4m,Q9BYD3,Q9BYD3,,PDB,7OF0,https://files.rcsb.org/download/7OF0.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7OF0.cif
+Myelin basic protein,http://www.ncbi.nlm.nih.gov/protein/AAH08749.3,AAH08749,P02686,PDB,1YMM,https://files.rcsb.org/download/1YMM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1YMM.cif
+GTPase KRas,P01116,P01116,,PDB,8TVK,https://files.rcsb.org/download/8TVK.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8TVK.cif
+Olfactory receptor 2D3,http://www.ncbi.nlm.nih.gov/protein/Q8NGH3.2,Q8NGH3,,AlphaFold,AF-Q8NGH3-F1,https://alphafold.ebi.ac.uk/files/AF-Q8NGH3-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8NGH3-F1.cif
+Claudin-34,H7C241,H7C241,,AlphaFold,AF-H7C241-F1,https://alphafold.ebi.ac.uk/files/AF-H7C241-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-H7C241-F1.cif
+Ras-like protein family member 10A,Q92737,Q92737,,AlphaFold,AF-Q92737-F1,https://alphafold.ebi.ac.uk/files/AF-Q92737-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q92737-F1.cif
+Interferon-induced transmembrane protein 10,A6NMD0,A6NMD0,,AlphaFold,AF-A6NMD0-F1,https://alphafold.ebi.ac.uk/files/AF-A6NMD0-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-A6NMD0-F1.cif
+Potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 3,Q9P1Z3,Q9P1Z3,,PDB,8INZ,https://files.rcsb.org/download/8INZ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8INZ.cif
+Transient receptor potential cation channel subfamily V member 2,http://www.ncbi.nlm.nih.gov/protein/AAD41724.1,AAD41724,Q9Y5S1,PDB,2F37,https://files.rcsb.org/download/2F37.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2F37.cif
+ATP-binding cassette sub-family B member 6,Q9NP58,Q9NP58,,PDB,7DNY,https://files.rcsb.org/download/7DNY.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7DNY.cif
+Cytochrome c oxidase subunit 1,http://www.ncbi.nlm.nih.gov/protein/AAR95501.1,AAR95501,Q6RKZ7,AlphaFold,AF-Q6RKZ7-F1,https://alphafold.ebi.ac.uk/files/AF-Q6RKZ7-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q6RKZ7-F1.cif
+Nucleoprotein,Q91UL1,Q91UL1,Q91UL1,PDB,8ROO,https://files.rcsb.org/download/8ROO.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8ROO.cif
+von Willebrand factor A domain-containing protein 3B,Q502W6,Q502W6,,AlphaFold,AF-Q502W6-F1,https://alphafold.ebi.ac.uk/files/AF-Q502W6-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q502W6-F1.cif
+Pre-glycoprotein polyprotein GP complex,P09991,P09991,P09991,PDB,8DMH,https://files.rcsb.org/download/8DMH.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8DMH.cif
+Gamma-aminobutyric acid receptor subunit alpha-3,P34903,P34903,,PDB,9CTP,https://files.rcsb.org/download/9CTP.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9CTP.cif
+ENTH domain-containing protein 1,Q8IYW4,Q8IYW4,,AlphaFold,AF-Q8IYW4-F1,https://alphafold.ebi.ac.uk/files/AF-Q8IYW4-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8IYW4-F1.cif
+Tumor protein p73,O15350,O15350,,PDB,2XWC,https://files.rcsb.org/download/2XWC.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2XWC.cif
+Nuclear autoantigen Sp-100,P23497,P23497,,PDB,9T2I,https://files.rcsb.org/download/9T2I.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9T2I.cif
+Zinc finger protein AEBP2,Q6ZN18,Q6ZN18,,PDB,8FYH,https://files.rcsb.org/download/8FYH.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8FYH.cif
+Early growth response protein 4,http://www.ncbi.nlm.nih.gov/protein/CAA49214.1,CAA49214,Q05215,AlphaFold,AF-Q05215-F1,https://alphafold.ebi.ac.uk/files/AF-Q05215-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q05215-F1.cif
+Calpain-7,Q9Y6W3,Q9Y6W3,,PDB,8UC6,https://files.rcsb.org/download/8UC6.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8UC6.cif
+E3 ubiquitin-protein ligase UBR4,Q5T4S7,Q5T4S7,,PDB,9NWD,https://files.rcsb.org/download/9NWD.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9NWD.cif
+GDP-fucose protein O-fucosyltransferase 4,Q495W5,Q495W5,,AlphaFold,AF-Q495W5-F1,https://alphafold.ebi.ac.uk/files/AF-Q495W5-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q495W5-F1.cif
+Dynein axonemal heavy chain 9,Q9NYC9,Q9NYC9,,PDB,8J07,https://files.rcsb.org/download/8J07.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8J07.cif
+Cilia- and flagella-associated protein 221,Q4G0U5,Q4G0U5,,AlphaFold,AF-Q4G0U5-F1,https://alphafold.ebi.ac.uk/files/AF-Q4G0U5-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q4G0U5-F1.cif
+Protein Nef,Q9YYU8,Q9YYU8,,PDB,4LNR,https://files.rcsb.org/download/4LNR.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4LNR.cif
+5-hydroxytryptamine receptor 5A,P47898,P47898,,PDB,7UM4,https://files.rcsb.org/download/7UM4.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7UM4.cif
+Early growth response protein 4,Q05215,Q05215,,AlphaFold,AF-Q05215-F1,https://alphafold.ebi.ac.uk/files/AF-Q05215-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q05215-F1.cif
+Hypothetical membrane protein,Q7CB38,Q7CB38,,AlphaFold,AF-Q7CB38-F1,https://alphafold.ebi.ac.uk/files/AF-Q7CB38-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q7CB38-F1.cif
+Zinc transporter ZIP10,Q9ULF5,Q9ULF5,,AlphaFold,AF-Q9ULF5-F1,https://alphafold.ebi.ac.uk/files/AF-Q9ULF5-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9ULF5-F1.cif
+Protein STPG3,Q8N7X2,Q8N7X2,,AlphaFold,AF-Q8N7X2-F1,https://alphafold.ebi.ac.uk/files/AF-Q8N7X2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q8N7X2-F1.cif
+Interleukin-12 receptor subunit beta-2,Q99665,Q99665,,PDB,8YI7,https://files.rcsb.org/download/8YI7.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8YI7.cif
+Melanocyte protein PMEL,P40967,P40967,,PDB,9LIP,https://files.rcsb.org/download/9LIP.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9LIP.cif
+WW domain-containing adapter protein with coiled-coil,Q9BTA9,Q9BTA9,,AlphaFold,AF-Q9BTA9-F1,https://alphafold.ebi.ac.uk/files/AF-Q9BTA9-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9BTA9-F1.cif
+Osteomodulin,Q99983,Q99983,,PDB,5YQ5,https://files.rcsb.org/download/5YQ5.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5YQ5.cif
+Protein Nef,Q9YYU3,Q9YYU3,,PDB,3VXM,https://files.rcsb.org/download/3VXM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3VXM.cif
+Matrix protein 1,P03485,P03485,,PDB,6Z5L,https://files.rcsb.org/download/6Z5L.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6Z5L.cif
+Small G protein signaling modulator 3,Q96HU1,Q96HU1,,AlphaFold,AF-Q96HU1-F1,https://alphafold.ebi.ac.uk/files/AF-Q96HU1-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q96HU1-F1.cif
+Collagen alpha-3(VI) chain,P12111,P12111,,PDB,9GTU,https://files.rcsb.org/download/9GTU.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9GTU.cif
+BTB/POZ domain-containing protein KCTD20,http://www.ncbi.nlm.nih.gov/protein/NP_080164.2,NP_080164,Q8CDD8,PDB,2CLZ,https://files.rcsb.org/download/2CLZ.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2CLZ.cif
+Phospholipid-transporting ATPase ABCA3,Q99758,Q99758,,PDB,7W01,https://files.rcsb.org/download/7W01.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7W01.cif
+Vacuolar fusion protein MON1 homolog A,Q86VX9,Q86VX9,,PDB,9LOL,https://files.rcsb.org/download/9LOL.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9LOL.cif
+Pyridoxal-dependent decarboxylase domain-containing protein 1,Q6P996,Q6P996,,AlphaFold,AF-Q6P996-F1,https://alphafold.ebi.ac.uk/files/AF-Q6P996-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q6P996-F1.cif
+Protein-arginine deiminase type-4,http://www.ncbi.nlm.nih.gov/protein/BAA34246.1,BAA34246,Q9Z183,PDB,6MNG,https://files.rcsb.org/download/6MNG.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\6MNG.cif
+"Platelet-activating factor acetylhydrolase 2, cytoplasmic",Q99487,Q99487,,AlphaFold,AF-Q99487-F1,https://alphafold.ebi.ac.uk/files/AF-Q99487-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q99487-F1.cif
+Insulin,P01308,P01308,,PDB,3W7Y,https://files.rcsb.org/download/3W7Y.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3W7Y.cif
+Membrane protein,P0DTC5,P0DTC5,,PDB,9CTW,https://files.rcsb.org/download/9CTW.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9CTW.cif
+Lytic switch protein BZLF1,http://www.ncbi.nlm.nih.gov/protein/Q3KSS8.1,Q3KSS8,,PDB,4JRX,https://files.rcsb.org/download/4JRX.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4JRX.cif
+Isoform 2 of Cytochrome P450 2S1,http://www.ncbi.nlm.nih.gov/protein/BAB55227.1,BAB55227,Q96SQ9,AlphaFold,AF-Q96SQ9-F1,https://alphafold.ebi.ac.uk/files/AF-Q96SQ9-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q96SQ9-F1.cif
+Ras GTPase-activating protein 1,P20936,P20936,,PDB,9BZ4,https://files.rcsb.org/download/9BZ4.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9BZ4.cif
+Rhoptry protein ROP7,http://www.ncbi.nlm.nih.gov/protein/ACI22623.1,ACI22623,B6E132,AlphaFold,AF-B6E132-F1,https://alphafold.ebi.ac.uk/files/AF-B6E132-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-B6E132-F1.cif
+Nucleoprotein,P03466,P03466,,PDB,2WFS,https://files.rcsb.org/download/2WFS.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2WFS.cif
+Plexin-A4,Q9HCM2,Q9HCM2,,AlphaFold,AF-Q9HCM2-F1,https://alphafold.ebi.ac.uk/files/AF-Q9HCM2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9HCM2-F1.cif
+Gag-Pol polyprotein,http://www.ncbi.nlm.nih.gov/protein/P03366.3,P03366,,PDB,3TL9,https://files.rcsb.org/download/3TL9.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3TL9.cif
+Endoplasmic reticulum membrane protein complex subunit 7,http://www.ncbi.nlm.nih.gov/protein/NP_064539.1,NP_064539,Q9NPA0,PDB,8J0O,https://files.rcsb.org/download/8J0O.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8J0O.cif
+65 kDa phosphoprotein,http://www.ncbi.nlm.nih.gov/protein/P06725.2,P06725,,PDB,7T6I,https://files.rcsb.org/download/7T6I.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7T6I.cif
+65 kDa phosphoprotein,http://www.ncbi.nlm.nih.gov/protein/P18139.2,P18139,,PDB,3BW9,https://files.rcsb.org/download/3BW9.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3BW9.cif
+Epstein-Barr nuclear antigen 1,http://www.ncbi.nlm.nih.gov/protein/ABB89251.1,ABB89251,Q1HVF7,PDB,4PRN,https://files.rcsb.org/download/4PRN.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4PRN.cif
+Spike glycoprotein,http://www.ncbi.nlm.nih.gov/protein/QIQ54048.1,QIQ54048,A0ACD6BAD7,PDB,7XNF,https://files.rcsb.org/download/7XNF.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7XNF.cif
+Epstein-Barr nuclear antigen 3,Q3KST2,Q3KST2,,PDB,3SKO,https://files.rcsb.org/download/3SKO.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3SKO.cif
+Cytochrome c oxidase subunit NDUFA4,Q62425,Q62425,Q62425,AlphaFold,AF-Q62425-F1,https://alphafold.ebi.ac.uk/files/AF-Q62425-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q62425-F1.cif
+HLA class II histocompatibility antigen gamma chain,P04233,P04233,,PDB,8VRW,https://files.rcsb.org/download/8VRW.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8VRW.cif
+Gag-Pol polyprotein,http://www.ncbi.nlm.nih.gov/protein/P05961.3,P05961,,PDB,1AAF,https://files.rcsb.org/download/1AAF.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1AAF.cif
+mRNA export factor ICP27 homolog,http://www.ncbi.nlm.nih.gov/protein/CAD53409.1,CAD53409,Q04360,AlphaFold,AF-0000000365833914,https://alphafold.ebi.ac.uk/files/AF-0000000365833914-model_v1.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-0000000365833914.cif
+Lytic switch protein BZLF1,P03206,P03206,,PDB,5SZX,https://files.rcsb.org/download/5SZX.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5SZX.cif
+Pneumolysin,http://www.ncbi.nlm.nih.gov/protein/P0C2J9.1,P0C2J9,,AlphaFold,AF-P0C2J9-F1,https://alphafold.ebi.ac.uk/files/AF-P0C2J9-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-P0C2J9-F1.cif
+Nucleoprotein,http://www.ncbi.nlm.nih.gov/protein/Q08041.2,Q08041,,PDB,8EN8,https://files.rcsb.org/download/8EN8.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8EN8.cif
+Melanocyte protein PMEL,http://www.ncbi.nlm.nih.gov/protein/Q60696.1,Q60696,Q60696,AlphaFold,AF-Q60696-F1,https://alphafold.ebi.ac.uk/files/AF-Q60696-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q60696-F1.cif
+G-protein coupled estrogen receptor 1,http://www.ncbi.nlm.nih.gov/protein/AAH82766.1,AAH82766,Q63ZY2,AlphaFold,AF-Q63ZY2-F1,https://alphafold.ebi.ac.uk/files/AF-Q63ZY2-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q63ZY2-F1.cif
+Ribonuclease H2 subunit B,A0A2R8Y7R8,A0A2R8Y7R8,,PDB,7N2P,https://files.rcsb.org/download/7N2P.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7N2P.cif
+65 kDa phosphoprotein,http://www.ncbi.nlm.nih.gov/protein/AAA45994.1,AAA45994,P18139,PDB,3BW9,https://files.rcsb.org/download/3BW9.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3BW9.cif
+Collagen alpha-1(VI) chain,P12109,P12109,,PDB,9GTU,https://files.rcsb.org/download/9GTU.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9GTU.cif
+U4/U6 small nuclear ribonucleoprotein Prp3,O43395,O43395,,PDB,8H6L,https://files.rcsb.org/download/8H6L.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8H6L.cif
+Melatonin receptor type 1B,P49286,P49286,,PDB,7VH0,https://files.rcsb.org/download/7VH0.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7VH0.cif
+CD9 antigen,P21926,P21926,,PDB,6K4J,https://files.rcsb.org/download/6K4J.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6K4J.cif
+Epstein-Barr nuclear antigen 1,http://www.ncbi.nlm.nih.gov/protein/Q3KSS4.1,Q3KSS4,,PDB,4PRD,https://files.rcsb.org/download/4PRD.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\4PRD.cif
+Neural cell adhesion molecule 1,P13591,P13591,,PDB,2VKW,https://files.rcsb.org/download/2VKW.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2VKW.cif
+Listeriolysin O,P13128,P13128,P13128,AlphaFold,AF-P13128-F1,https://alphafold.ebi.ac.uk/files/AF-P13128-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P13128-F1.cif
+Latent membrane protein 2,P13285,P13285,,PDB,5GRD,https://files.rcsb.org/download/5GRD.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5GRD.cif
+Cytochrome c,http://www.ncbi.nlm.nih.gov/protein/P00021.2,P00021,P00021,PDB,1KTD,https://files.rcsb.org/download/1KTD.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\1KTD.cif
+Protein UL40,http://www.ncbi.nlm.nih.gov/protein/P16780.1,P16780,,PDB,2ESV,https://files.rcsb.org/download/2ESV.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\2ESV.cif
+Glutamate decarboxylase 2,http://www.ncbi.nlm.nih.gov/protein/P48320.1,P48320,P48320,AlphaFold,AF-P48320-F1,https://alphafold.ebi.ac.uk/files/AF-P48320-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-P48320-F1.cif
+Beta-adducin,Q9QYB8,Q9QYB8,Q9QYB8,AlphaFold,AF-Q9QYB8-F1,https://alphafold.ebi.ac.uk/files/AF-Q9QYB8-F1-model_v6.cif,downloaded,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q9QYB8-F1.cif
+,F5H0S1,F5H0S1,,AlphaFold,AF-F5H0S1-F1,https://alphafold.ebi.ac.uk/files/AF-F5H0S1-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-F5H0S1-F1.cif
+Islet amyloid polypeptide,P10997,P10997,,PDB,3G7W,https://files.rcsb.org/download/3G7W.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3G7W.cif
+Myelin basic protein,P02686,P02686,,PDB,1YMM,https://files.rcsb.org/download/1YMM.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1YMM.cif
+ELAV-like protein 4,http://www.ncbi.nlm.nih.gov/protein/P26378.1,P26378,,PDB,1FXL,https://files.rcsb.org/download/1FXL.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1FXL.cif
+ATP-binding cassette sub-family D member 3,P28288,P28288,,PDB,9NGJ,https://files.rcsb.org/download/9NGJ.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9NGJ.cif
+Probable multifunctional mycocerosic acid synthase membrane-associated Mas,http://www.ncbi.nlm.nih.gov/protein/Q02251.2,Q02251,,PDB,9D30,https://files.rcsb.org/download/9D30.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\9D30.cif
+Cytochrome c oxidase subunit NDUFA4,http://www.ncbi.nlm.nih.gov/protein/NP_035016.1,NP_035016,Q62425,AlphaFold,AF-Q62425-F1,https://alphafold.ebi.ac.uk/files/AF-Q62425-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q62425-F1.cif
+ADP-ribose pyrophosphatase,http://www.ncbi.nlm.nih.gov/protein/Q01976.2,Q01976,,AlphaFold,AF-Q01976-F1,https://alphafold.ebi.ac.uk/files/AF-Q01976-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q01976-F1.cif
+Protein Nef,Q9WPU2,Q9WPU2,,PDB,3VXS,https://files.rcsb.org/download/3VXS.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3VXS.cif
+Nucleoprotein,http://www.ncbi.nlm.nih.gov/protein/Q09159.1,Q09159,,PDB,8EMF,https://files.rcsb.org/download/8EMF.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\8EMF.cif
+Splicing factor U2AF 65 kDa subunit,P26368,P26368,,PDB,5EV3,https://files.rcsb.org/download/5EV3.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\5EV3.cif
+Thioredoxin domain-containing protein 11,Q6PKC3,Q6PKC3,,AlphaFold,AF-Q6PKC3-F1,https://alphafold.ebi.ac.uk/files/AF-Q6PKC3-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q6PKC3-F1.cif
+RNA-binding protein 5,Q91YE7,Q91YE7,Q91YE7,PDB,2CLV,https://files.rcsb.org/download/2CLV.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\2CLV.cif
+ATP-binding cassette sub-family C member 9,O60706,O60706,,AlphaFold,AF-O60706-F1,https://alphafold.ebi.ac.uk/files/AF-O60706-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-O60706-F1.cif
+Phosphomannomutase/phosphoglucomutase,http://www.ncbi.nlm.nih.gov/protein/AAA25701.1,AAA25701,P26276,PDB,1P5D,https://files.rcsb.org/download/1P5D.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\1P5D.cif
+Protein-cysteine N-palmitoyltransferase HHAT,Q5VTY9,Q5VTY9,,PDB,7MHY,https://files.rcsb.org/download/7MHY.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\7MHY.cif
+Uncharacterized protein,http://www.ncbi.nlm.nih.gov/protein/WP_214918363.1,WP_214918363,A0A944DQG0,AlphaFold,AF-A0A944DQG0-F1,https://alphafold.ebi.ac.uk/files/AF-A0A944DQG0-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-A0A944DQG0-F1.cif
+N-acetylmuramoyl-L-alanine amidase CwlH,http://www.ncbi.nlm.nih.gov/protein/P54450.1,P54450,,AlphaFold,AF-P54450-F1,https://alphafold.ebi.ac.uk/files/AF-P54450-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-P54450-F1.cif
+Melanoma-associated antigen 8,P43361,P43361,P43361,PDB,8FJB,https://files.rcsb.org/download/8FJB.cif,downloaded,D:\codeworkplace\others\data\target\raw\pdb\8FJB.cif
+Insulin,http://www.ncbi.nlm.nih.gov/protein/ABI63346.1,ABI63346,A6XGL2,PDB,6PXW,https://files.rcsb.org/download/6PXW.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\6PXW.cif
+GTPase Der,http://www.ncbi.nlm.nih.gov/protein/P0A6P5.1,P0A6P5,,PDB,3J8G,https://files.rcsb.org/download/3J8G.cif,already_exists,D:\codeworkplace\others\data\target\raw\pdb\3J8G.cif
+Mutator family transposase,Q48368,Q48368,,AlphaFold,AF-Q48368-F1,https://alphafold.ebi.ac.uk/files/AF-Q48368-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-Q48368-F1.cif
+Mutator family transposase,O06248,O06248,,AlphaFold,AF-O06248-F1,https://alphafold.ebi.ac.uk/files/AF-O06248-F1-model_v6.cif,already_exists,D:\codeworkplace\others\data\target\raw\alphafold\AF-O06248-F1.cif

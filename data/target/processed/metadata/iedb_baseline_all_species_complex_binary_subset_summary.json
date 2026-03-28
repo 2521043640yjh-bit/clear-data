@@ -1,0 +1,20 @@
+{
+  "input_candidate_file": "iedb_baseline_all_species_complex_candidates.csv",
+  "complex_rows_all": 756,
+  "complex_unique_pdb_all": 52,
+  "complex_binary_rows": 614,
+  "complex_binary_unique_pdb": 49,
+  "label_counts": {
+    "0": 164,
+    "1": 450
+  },
+  "set_counts": {
+    "test": 142,
+    "train": 442,
+    "val": 30
+  },
+  "receptor_type_counts": {
+    "Antibody": 500,
+    "TCR": 114
+  }
+}

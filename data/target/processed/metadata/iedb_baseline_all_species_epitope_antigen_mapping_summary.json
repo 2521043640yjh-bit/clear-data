@@ -1,0 +1,18 @@
+{
+  "input_file": "iedb_baseline_all_species_structure_ready_metadata.csv",
+  "unique_antigen_count": 670,
+  "unique_accession_count": 574,
+  "download_status_counts": {
+    "downloaded": 574,
+    "missing_accession": 96
+  },
+  "mapping_status_counts": {
+    "downloaded": 59,
+    "missing_accession": 1134,
+    "multiple_match": 541,
+    "no_match": 19,
+    "unique_match": 2655
+  },
+  "unique_match_count": 2655,
+  "multiple_match_count": 541
+}

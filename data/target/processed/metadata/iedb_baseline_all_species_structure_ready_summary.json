@@ -1,0 +1,25 @@
+{
+  "metadata_file": "iedb_baseline_all_species_strict_core_metadata.csv",
+  "mapping_file": "iedb_baseline_all_species_structure_mapping_enriched.csv",
+  "manifest_file": "iedb_baseline_all_species_structure_download_manifest.csv",
+  "row_count": 4408,
+  "unique_antigen_count": 670,
+  "rows_with_resolved_mapping": 2795,
+  "rows_with_local_structure": 2795,
+  "rows_without_local_structure": 1613,
+  "unique_antigens_with_local_structure": 439,
+  "unique_antigens_without_local_structure": 231,
+  "structure_selected_source_counts": {
+    "AlphaFold": 348,
+    "PDB": 2447,
+    "unresolved": 1613
+  },
+  "structure_mapping_status_counts": {
+    "resolved_downloaded": 2795,
+    "unresolved": 1613
+  },
+  "receptor_type_counts": {
+    "Antibody": 2931,
+    "TCR": 1477
+  }
+}

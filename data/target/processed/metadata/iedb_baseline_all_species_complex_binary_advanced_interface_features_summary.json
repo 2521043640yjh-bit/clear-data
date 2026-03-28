@@ -1,0 +1,23 @@
+{
+  "input_candidate_file": "iedb_baseline_all_species_complex_binary_subset.csv",
+  "input_complex_row_count": 614,
+  "unique_interface_structure_count": 49,
+  "sample_row_count": 614,
+  "receptor_type_counts": {
+    "Antibody": 500,
+    "TCR": 114
+  },
+  "non_null_feature_counts": {
+    "feature_interface_contact_atom_pair_count": 49,
+    "feature_interface_contact_residue_pair_count": 49,
+    "feature_interface_network_density": 49,
+    "feature_hydrophobic_match_count": 49
+  },
+  "external_tool_status": {
+    "apbs_available": false,
+    "pdb2pqr_available": false,
+    "msms_available": false,
+    "hbplus_available": false,
+    "fade_available": false
+  }
+}

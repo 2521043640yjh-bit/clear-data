@@ -1,0 +1,20 @@
+{
+  "input_file": "iedb_current_human_linear_structure_ready_metadata.csv",
+  "unique_antigen_count": 373,
+  "unique_accession_count": 322,
+  "download_status_counts": {
+    "downloaded": 321,
+    "failed: HTTPSConnectionPool(host='rest.uniprot.org', port=443): Max retries exceeded with url: /uniprotkb/Q0P289.fasta (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))": 1,
+    "missing_accession": 51
+  },
+  "mapping_status_counts": {
+    "downloaded": 7,
+    "failed: HTTPSConnectionPool(host='rest.uniprot.org', port=443): Max retries exceeded with url: /uniprotkb/Q0P289.fasta (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))": 1,
+    "missing_accession": 680,
+    "multiple_match": 368,
+    "no_match": 12,
+    "unique_match": 1411
+  },
+  "unique_match_count": 1411,
+  "multiple_match_count": 368
+}

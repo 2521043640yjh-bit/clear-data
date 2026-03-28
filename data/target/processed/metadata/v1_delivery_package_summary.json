@@ -1,0 +1,46 @@
+{
+  "input_structure_ready_file": "iedb_current_human_linear_structure_ready_metadata.csv",
+  "input_sample_feature_file": "iedb_current_human_linear_sample_with_basic_structure_features.csv",
+  "input_epitope_mapping_file": "iedb_current_human_linear_epitope_antigen_mapping.csv",
+  "input_complex_candidate_file": "iedb_current_human_linear_complex_candidates.csv",
+  "row_count": 2001,
+  "label_counts": {
+    "0": 1167,
+    "1": 834
+  },
+  "set_counts": {
+    "test": 359,
+    "train": 1517,
+    "val": 125
+  },
+  "receptor_type_counts": {
+    "Antibody": 958,
+    "TCR": 1043
+  },
+  "structure_available_count": 1221,
+  "epitope_unique_match_count": 1137,
+  "complex_candidate_count": 394,
+  "structure_source_counts": {
+    "AlphaFold": 85,
+    "PDB": 1136,
+    "unresolved": 780
+  },
+  "feature_null_fraction": {
+    "feature_delta_sasa": 1.0,
+    "feature_interface_network_density": 1.0,
+    "feature_interface_network_centrality": 1.0,
+    "feature_hydrophobic_match_count": 1.0,
+    "feature_evolutionary_conservation": 1.0,
+    "feature_hbond_count": 1.0,
+    "feature_shape_complementarity": 1.0,
+    "feature_electrostatic_potential_mean": 1.0,
+    "feature_surface_curvature_multiscale_1_5A": 1.0,
+    "feature_surface_curvature_multiscale_1_0A": 1.0,
+    "feature_surface_curvature_multiscale_0_5A": 1.0,
+    "feature_surface_curvature_mean": 1.0,
+    "feature_surface_curvature_gaussian": 1.0,
+    "estimated_mean_plddt": 0.9575212393803099,
+    "alphafold_global_confidence": 0.9575212393803099
+  },
+  "placeholder_feature_count": 13
+}

@@ -1,0 +1,28 @@
+{
+  "input_file": "iedb_baseline_all_species_strict_core_metadata.csv",
+  "unique_antigen_count": 670,
+  "seed_mapping_file": null,
+  "seed_reused_count": 0,
+  "accession_kind_counts": {
+    "missing": 4,
+    "non_uniprot_accession": 104,
+    "resolved_to_uniprot": 214,
+    "uniprot_like": 348
+  },
+  "pdb_query_status_counts": {
+    "matched": 290,
+    "query_failed": 272,
+    "skipped_non_uniprot": 108
+  },
+  "alphafold_query_status_counts": {
+    "matched": 353,
+    "no_match": 6,
+    "query_failed": 203,
+    "skipped_non_uniprot": 108
+  },
+  "selected_structure_source_counts": {
+    "AlphaFold": 139,
+    "PDB": 290,
+    "unresolved": 241
+  }
+}

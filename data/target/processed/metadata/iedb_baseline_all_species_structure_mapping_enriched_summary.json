@@ -1,0 +1,25 @@
+{
+  "input_file": "iedb_baseline_all_species_structure_mapping.csv",
+  "row_count": 670,
+  "updated_rows": 6,
+  "accession_kind_counts": {
+    "missing": 4,
+    "non_uniprot_accession": 92,
+    "resolved_to_uniprot": 226,
+    "uniprot_like": 348
+  },
+  "uniprot_resolution_status_counts": {
+    "no_match": 68,
+    "no_unique_match": 19,
+    "not_attempted": 1,
+    "not_needed": 139,
+    "query_failed": 5,
+    "resolved": 226,
+    "NaN": 212
+  },
+  "selected_structure_source_counts": {
+    "AlphaFold": 138,
+    "PDB": 301,
+    "unresolved": 231
+  }
+}
